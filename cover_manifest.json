@@ -1,0 +1,81 @@
+{
+ "series": "구조 먼저 그리기 연구실 13 · 장면·풍부한 표정 편",
+ "version": "v1.0",
+ "date": "2026-12-12",
+ "total_images": 172,
+ "received": 0,
+ "covers": {
+  "cover_index": {
+   "file": "cover_index.webp",
+   "page": "index.html",
+   "alt": "연구실 표정 극장에서 장면 표정과 풍부한 표정을 연기하는 연구원들 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_01": {
+   "file": "cover_01.webp",
+   "page": "01_romance.html",
+   "alt": "연구실 화이트데이 · 초콜릿 상자를 받고 얼굴이 빨개진 하루와 홍조 붓을 든 주판봇 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_02": {
+   "file": "cover_02.webp",
+   "page": "02_food.html",
+   "alt": "연구실 회식 · 볼이 빵빵하게 먹는 모아와 빈 접시를 든 주판봇 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_03": {
+   "file": "cover_03.webp",
+   "page": "03_rest.html",
+   "alt": "연구실 새벽 · 책상에 엎드려 잠든 시아와 담요를 덮어 주는 초파리 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_04": {
+   "file": "cover_04.webp",
+   "page": "04_positive1.html",
+   "alt": "연구실 발표회 · 단상의 모아와 박수 치는 주판봇, 반짝이는 조명 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_05": {
+   "file": "cover_05.webp",
+   "page": "05_positive2.html",
+   "alt": "연구실 선물 · 실험 노트를 받고 눈이 반짝이는 하루와 리본을 든 초파리 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_06": {
+   "file": "cover_06.webp",
+   "page": "06_negative1.html",
+   "alt": "고장 난 냉난방기 앞 · 공구를 든 박사와 연기를 뿜는 주판봇 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_07": {
+   "file": "cover_07.webp",
+   "page": "07_negative2.html",
+   "alt": "연구실 송년 연극 · 악역 망토를 두른 시아와 조명을 비추는 초파리, 객석의 연구원들 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_08": {
+   "file": "cover_08.webp",
+   "page": "08_items.html",
+   "alt": "연구실 아이템 상자 · 홍조 스티커와 땀방울을 고르는 연구원들 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_09": {
+   "file": "cover_09.webp",
+   "page": "09_character_ai.html",
+   "alt": "연구실 캐릭터 소개 촬영 · 같은 '웃음'을 서로 다르게 짓는 네 사람 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_10": {
+   "file": "cover_10.webp",
+   "page": "10_failure_lab.html",
+   "alt": "연구실 진단 책상 · 실패작 여덟 장 앞의 주판봇과 다섯 줄 점검표를 든 초파리 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  },
+  "cover_11": {
+   "file": "cover_11.webp",
+   "page": "practice/index.html",
+   "alt": "연구실 표정 연습대 · 실전 연습장 — 픽셀풍 표지",
+   "status": "그림 준비 중"
+  }
+ }
+}
