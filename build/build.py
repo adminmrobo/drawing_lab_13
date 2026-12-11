@@ -482,13 +482,13 @@ def build_index():
 <div class="tbl" style="margin-top:16px"><table><thead><tr><th>부</th><th>제목</th><th>이 부를 배우는 까닭</th><th>핵심</th></tr></thead><tbody>
 {''.join(f"<tr><td>{n}</td><td>{E(t)}</td><td>{E(a)}</td><td>{E(b)}</td></tr>" for n, t, a, b in FLOW)}</tbody></table></div>
 <h3 style="margin-top:22px">한눈에 보는 표정의 열쇠 (예시)</h3>
-<div class="tbl"><table><thead><tr><th>묶음</th><th>표정</th><th>가르는 열쇠</th><th>배우는 곳</th></tr></thead><tbody>
-<tr><td>연애</td><td>부끄러움·설렘·질투·애틋함</td><td>홍조의 양·시선 / 눈썹 방향·하이라이트 / 가는 눈과 상대</td><td><a href="01_romance.html">1부</a></td></tr>
-<tr><td>음식</td><td>맛있음·맛없음·취함·배고픔</td><td>먹는 중의 볼 / 단계와 모이는 방향 / 초점 풀림 / 빌려 오는 얼굴</td><td><a href="02_food.html">2부</a></td></tr>
-<tr><td>휴식</td><td>피곤·잠든 얼굴·잠 깬 얼굴</td><td>표정 × (1 − 피로) / 아래로 둥근 감은 눈 / 눈썹–눈 거리</td><td><a href="03_rest.html">3부</a></td></tr>
-<tr><td>긍정</td><td>진지함·장난기·상쾌함·우쭐함·감동·편안함·부탁</td><td>곧은 시선 / 몸짓 / 바람 / 위로 향한 부품 / 섞기 / 웃음과 잠 사이 / 무게</td><td><a href="04_positive1.html">4부</a> · <a href="05_positive2.html">5부</a></td></tr>
-<tr><td>부정</td><td>어이없음·참기·아픔·더위와 추위·광기·꿍꿍이·비웃음·얼버무림</td><td>한숨 / 가운데로 모임 / 시간 / 힘의 방향 / 엇갈림 / 비대칭 / 내려다봄 / 도망가는 시선</td><td><a href="06_negative1.html">6부</a> · <a href="07_negative2.html">7부</a></td></tr>
-<tr><td>아이템과 AI</td><td colspan="2">아이템 하나가 속마음을 정하고 둘까지 · 다섯 줄 문장(장면 · 바탕 · 시선 · 아이템 · 몸짓) · 한 장씩 부분 수정</td><td><a href="08_items.html">8부</a> · <a href="09_character_ai.html">9부</a></td></tr>
+<div class="tbl"><table><thead><tr><th>묶음</th><th>표정</th><th>가르는 열쇠</th><th>자주 쓰는 아이템</th><th>배우는 곳</th></tr></thead><tbody>
+<tr><td>연애</td><td>부끄러움·설렘·질투·애틋함</td><td>홍조의 양·시선 / 눈썹 방향·하이라이트 / 가는 눈과 상대</td><td>홍조·땀</td><td><a href="01_romance.html">1부</a></td></tr>
+<tr><td>음식</td><td>맛있음·맛없음·취함·배고픔</td><td>먹는 중의 볼 / 단계와 모이는 방향 / 초점 풀림 / 빌려 오는 얼굴</td><td>홍조·창백·땀·둥근 기호</td><td><a href="02_food.html">2부</a></td></tr>
+<tr><td>휴식</td><td>피곤·잠든 얼굴·잠 깬 얼굴</td><td>표정 × (1 − 피로) / 아래로 둥근 감은 눈 / 눈썹–눈 거리</td><td>눈 밑 그늘·땀·Z·둥근 기호</td><td><a href="03_rest.html">3부</a></td></tr>
+<tr><td>긍정</td><td>진지함·장난기·상쾌함·우쭐함·감동·편안함·부탁</td><td>곧은 시선 / 몸짓 / 바람 / 위로 향한 부품 / 섞기 / 웃음과 잠 사이 / 무게</td><td>반짝임·홍조·눈물</td><td><a href="04_positive1.html">4부</a> · <a href="05_positive2.html">5부</a></td></tr>
+<tr><td>부정</td><td>어이없음·참기·아픔·더위와 추위·광기·꿍꿍이·비웃음·얼버무림</td><td>한숨 / 가운데로 모임 / 시간 / 힘의 방향 / 엇갈림 / 비대칭 / 내려다봄 / 도망가는 시선</td><td>땀·한숨·그늘·창백·떨림</td><td><a href="06_negative1.html">6부</a> · <a href="07_negative2.html">7부</a></td></tr>
+<tr><td>아이템과 AI</td><td colspan="3">아이템 하나가 속마음을 정하고 둘까지 · 다섯 줄 문장(장면 · 바탕 · 시선 · 아이템 · 몸짓) · 한 장씩 부분 수정</td><td><a href="08_items.html">8부</a> · <a href="09_character_ai.html">9부</a></td></tr>
 </tbody></table></div></div></section>
 <section id="cast"><div class="wrap"><h2>등장인물</h2><div class="cast-grid">{''.join(f'<div class="who">{face(k, "e01" if k in ("haru","sia","moa") else "e13")}<b>{E(CH[k][0])}</b><span>{E(CH[k][1])}</span></div>' for k in ["doctor","haru","sia","moa","jupanbot","fruitfly","x1","x2","x3"])}</div>
 <p class="hint" style="margin-top:10px">하루·시아·모아는 20대 성인 연구원, 박사는 성인 남성입니다. 실험 얼굴과 그림 속 인물도 모두 성인입니다.</p></div></section>

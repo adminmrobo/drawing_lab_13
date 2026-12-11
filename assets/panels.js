@@ -258,7 +258,7 @@ P.p0_map=function(h){var cur=null;function draw(){var nar=(h.clientWidth||800)<6
     pos.forEach(function(q){var it=q[0];if(it[0]==='H'){ktxt(s,12,q[1]*ch+26,it[1],{size:15,fill:C.navy,weight:'bold'});return;}
       var x=20+q[2]*cw+cw/2-10,y=q[1]*ch+30+ch/2;var g=el('g',{style:'cursor:pointer'},s);var on=cur&&cur[0]===it[0];
       el('rect',{x:x-cw/2+8,y:y-ch/2+6,width:cw-16,height:ch-12,rx:10,fill:on?'#fff7ec':'#fff',stroke:on?C.orange:'#d5dbe2','stroke-width':on?2.5:1.2},g);
-      face(g,x,y-12,30,FP(NAMED[it[0]][1]),{mark:MK[PMODEL[it[1]]],body:false});ktxt(g,x,y+52,nmOf(it[0]),{size:12,anchor:'middle',fill:C.ink});
+      face(g,x,y-12,30,FP(NAMED[it[0]][1]),{mark:MK[it[0]==='drunk'?'doctor':PMODEL[it[1]]],body:false});ktxt(g,x,y+52,nmOf(it[0]),{size:12,anchor:'middle',fill:C.ink});
       g.addEventListener('click',function(){cur=it;draw();});});
     out(h).innerHTML=cur?'<b>'+nmOf(cur[0])+'</b> — 자세히 배우는 곳: <a href="'+cur[1]+'.html">'+(+cur[1].slice(0,2))+'부</a>':'얼굴을 눌러 보세요. 같은 실험 얼굴에 눈썹·눈·입과 아이템만 바꿔 27가지 표정을 그렸습니다.';}
   window.addEventListener('resize',function(){});draw();};
