@@ -13,7 +13,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie. Expression: stern man's restrained smile: steady eyes, brows level, only the mouth corners lifted slightly
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 2. d9_1b.webp ★새 대화
@@ -27,7 +27,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie. Expression: rare burst of laughter: head thrown back, eyes closed in crescents, mouth wide open
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 3. d9_2a.webp
@@ -41,7 +41,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one upper-body portrait (head to waist), three-quarter view, hands visible.
 Character: Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled maid headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron. Expression: Scene: first bite of a cream bun. Expression: eyes closed in bliss, brows relaxed and lowered, cheeks puffed while chewing. Gaze: drifting away from the food. Symbols: ONLY a soft blush. Gesture: holding the bun, a crumb at the corner of the mouth
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 4. d9_2b.webp ★새 대화
@@ -55,7 +55,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one upper-body portrait (head to waist), three-quarter view, hands visible.
 Character: Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled maid headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron. Expression: Scene: first bite of a cream bun. Expression: eyes closed in bliss, brows relaxed and lowered, cheeks puffed while chewing. Symbols: ONLY a soft blush. Gesture: holding the bun, a crumb at the corner of the mouth
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 5. d9_3a.webp
@@ -69,7 +69,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: neutral reference face: brows level, eyes normally open, lips closed; plain white background; this is the base for an expression sheet
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 6. d9_3b.webp ★새 대화
@@ -83,5 +83,5 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: same framing and size as the attached base image; change ONLY the face to: tired — drooping brows, half-open eyes, dark circles, lips slightly parted; hair buns, streak, clothes unchanged
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```

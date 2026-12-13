@@ -13,7 +13,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes, small silver earrings), wearing charcoal-black long-sleeved maid dress, large gray bow at the collar, long white frilled apron. Expression: out of breath after running: mouth open, chin lifted, eyes squeezed, sweat drops, small breath puffs, NO dark circles
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 2. d3_1b.webp ★새 대화
@@ -27,7 +27,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes, small silver earrings), wearing charcoal-black long-sleeved maid dress, large gray bow at the collar, long white frilled apron. Expression: mentally worn out: brows knitted, eyes closed, a long sigh puff, a soft gray shadow over the face
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 3. d3_2a.webp
@@ -41,7 +41,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes, small silver earrings), wearing charcoal-black long-sleeved maid dress, large gray bow at the collar, long white frilled apron. Expression: asleep, closed eyelids curving downward, flat relaxed brows, mouth corners softly lifted, light blush, a tiny bit of drool
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 4. d3_2b.webp ★새 대화
@@ -55,7 +55,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes, small silver earrings), wearing charcoal-black long-sleeved maid dress, large gray bow at the collar, long white frilled apron. Expression: asleep, closed eyelids, brows knitted in a frown, teeth clenched, one sweat drop
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 5. d3_3a.webp
@@ -69,7 +69,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one upper-body portrait (head to waist), three-quarter view, hands visible.
 Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes, small silver earrings), wearing charcoal-black long-sleeved maid dress, large gray bow at the collar, long white frilled apron. Expression: just woke up, dazed: eyebrows raised but eyelids half open, lips loosely parted, messy bed hair, small round symbols, NO dark circles
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 6. d3_3b.webp ★새 대화
@@ -83,5 +83,5 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one upper-body portrait (head to waist), three-quarter view, hands visible.
 Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes, small silver earrings), wearing charcoal-black long-sleeved maid dress, large gray bow at the collar, long white frilled apron. Expression: woke up refreshed: stretching one arm up, one eye closed, bright smile, slightly messy hair
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```

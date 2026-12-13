@@ -13,7 +13,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: strongly embarrassed after a mistake: strong blush across both cheeks and the nose with short diagonal blush lines, one sweat drop at the temple, eyes looking down and away, small wavy closed mouth
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 2. m1_1b.webp ★새 대화
@@ -27,7 +27,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: blushing
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 3. m1_2a.webp
@@ -41,7 +41,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: angry to hide embarrassment — base: brows pulled down, teeth clenched; PLUS layer: strong blush with diagonal lines, one sweat drop, eyes not quite meeting the viewer
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 4. m1_2b.webp ★새 대화
@@ -55,7 +55,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: angry: brows pulled down, teeth clenched, no blush, no sweat, staring at the viewer
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 5. m1_3a.webp
@@ -69,7 +69,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: heart-pounding anticipation: eyebrows raised evenly (NOT slanted), eyes wide with three sparkling highlights, lips slightly parted, soft blush, no tears
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 6. m1_3b.webp ★새 대화
@@ -83,5 +83,5 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: bittersweet longing: inner ends of the brows raised (slanted), eyes moist with large soft highlights, mouth corners slightly down, the same soft blush
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```

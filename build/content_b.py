@@ -255,7 +255,7 @@ P5 = dict(
        img=("s5_3_comfy", "하루의 편안함 두 장 — 온천 수건을 머리에 얹고 눈을 반쯤 감은 채 볼이 붉어진 얼굴, 칭찬을 받고 눈썹이 녹아내리듯 처진 얼굴, 주변에 작은 꽃 기호", "16/9"),
        ai=("AI에게 'feeling good, relaxed'라고 했더니 그냥 웃는 얼굴이 나왔습니다. 무엇을 적을까요?",
            "힘이 풀린 부품을 적습니다. 'blissfully relaxed, soaking in a hot spring, submerged up to the shoulders, bare shoulders above the water (no clothes visible), water surface and steam cover everything below the shoulders, a folded towel on the head: eyebrows and eye corners drooping, eyes half-closed, soft blush on the cheeks, lips loosely parted in a gentle smile, small flower symbols, towel on the head'. 장면을 일상(온천·칭찬)으로 정해 둡니다."),
-       limit="이 편은 온천·마사지·칭찬 같은 일상의 편안함만 다룹니다. 그림의 수위는 이 프로젝트의 공통 수위 기준(19세 성인물 미만)을 따릅니다.",
+       limit="이 편은 온천·마사지·칭찬 같은 일상의 편안함만 다룹니다. 그림의 수위는 이 프로젝트의 공통 수위 기준(방송 수준까지 · 성인)을 따릅니다.",
        quiz=("편안함으로 읽히는 눈 뜬 정도는?", ["다 뜬 눈(1.0)", "반쯤 감은 눈(0.3~0.5)", "다 감은 눈(0)"], 1,
              "다 뜨면 웃음, 다 감으면 잠에 가깝습니다.", "실험에서 눈 뜬 정도를 끝까지 움직여 보세요.")),
   dict(id="s4", title="부탁은 무게에 따라 바탕이 바뀐다", sub="가벼운 부탁은 웃음 + 미안한 눈썹 + 한 손, 무거운 부탁은 진지함이나 곤란함 + 미간 + 홍조·땀·눈물 + 두 손",

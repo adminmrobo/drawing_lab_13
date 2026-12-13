@@ -14,7 +14,7 @@ Layout: one bust portrait (head and shoulders), facing three-quarter toward the 
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: angry expression with brows pulled down, teeth bared, only a very faint blush, staring straight ahead (intentional failure example)
 This picture is a deliberate failure example for a tutorial; draw it cleanly and clearly.
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 2. f1_fixed.webp ★새 대화
@@ -28,7 +28,7 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Expression: shy smile after being praised: brows slightly raised in the middle, eyes softly curved, small closed smile, glancing down and away, blush with short diagonal lines, one sweat drop
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 3. f2_fail.webp
@@ -43,7 +43,7 @@ Layout: one bust portrait (head and shoulders), facing three-quarter toward the 
 Character: Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled maid headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron. Expression: smug but looking DOWN at the viewer with the irises touching the lower lids, chin raised high, brows knitted, one mouth corner raised, a band of shadow across the eyes (intentional failure example)
 This picture is a deliberate failure example for a tutorial; draw it cleanly and clearly.
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```
 
 ## 4. f2_fixed.webp ★새 대화
@@ -57,5 +57,5 @@ Match the attached reference images exactly (face shape, hair, colors, accessori
 Layout: one bust portrait (head and shoulders), facing three-quarter toward the viewer.
 Character: Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled maid headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron. Expression: proud and friendly: brow tails, cheeks and mouth corners lifted, chin slightly raised, looking straight at the viewer, bright face, small sparkles
 Plain off-white studio background, soft even front light.
-Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character.
+Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character.
 ```

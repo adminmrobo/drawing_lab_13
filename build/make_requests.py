@@ -11,8 +11,8 @@ PIX = "Art style (required, always): 16-bit RPG style pixel art with clearly vis
 ANI = "Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.\nMatch the attached reference images exactly (face shape, hair, colors, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described."
 SEMI = "Art style: semi-realistic anime illustration, soft painterly shading, realistic skin tones, natural adult proportions.\nMatch the attached reference images (hair, colors, accessories). The character is an adult in her twenties."
 REAL = "Art style: photorealistic cosplay photograph of a FICTIONAL adult model (in her twenties) dressed as the character in the attached reference, soft studio light. The model must not resemble any real person or celebrity."
-END = "Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall), no school uniform, not resembling any real person or famous anime character."
-ENDC = "No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult, modest outfits."
+END = "Content rating: broadcast-safe, general TV level (natural adult body shapes and fitted everyday clothing are fine; no nudity, no underwear or lingerie, no see-through clothing, no sexualized poses or camera angles that focus on specific body parts). All characters are adults with adult faces, about 7 heads tall, never childlike. No school uniform. No text, no letters, no numbers, no logos, no watermark, no speech bubbles. Not resembling any real person or famous anime character."
+ENDC = "No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult with an adult face, broadcast-safe (no nudity, no lingerie, no sexualized poses)."
 SAFE = "Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright."
 CH = {
  "haru": "Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes)",
@@ -200,7 +200,7 @@ def write():
 - ★새 대화 표시(B 비교 그림, 고친 그림)는 같은 참고 그림을 첨부한 **새 대화**에서 만듭니다.
 - 고칠 그림(실패 그림)은 첨부하지 않습니다. 첨부하면 그대로 따라 그립니다.
 - 고정값은 개수와 자리까지 적었습니다(하루: 번 EXACTLY TWO, 남색 줄 CENTER / 모아: 리본은 LEFT ear = 보는 사람의 오른쪽 / 시아: 머리 장식 없음 / 박사: 청록 사각 안경).
-- 수위: 공통 수위 기준(19세 성인물 미만). 모든 인물은 성인(약 7두신), 노출·속옷·교복 없음. 7부 악역 장면은 무대 연기(망토·조명)로만 그립니다. 술 장면은 성인 박사의 회식 잔 정도, 아픔 장면에 상처·피 없음.
+- 수위: 공통 수위 기준(방송 수준까지 · 성인). 모든 인물은 성인(약 7두신), 노출·속옷·교복 없음. 7부 악역 장면은 무대 연기(망토·조명)로만 그립니다. 술 장면은 성인 박사의 회식 잔 정도, 아픔 장면에 상처·피 없음.
 - 받은 그림은 `checklist.csv` 의 '저장 이름'(WebP 또는 PNG) 그대로 보내 주세요. 크기: 표지 1600×900, 가로 1200×675, 세로 600×900으로 맞춰 넣습니다.
 - 받는 순서(권장): ① 1번 zip 표지와 본문 단계 → ② 4번 zip 실패와 고친 그림 → ③ 2번 zip 직접 만들기 A·B → ④ 3번 zip 연습 과제. 받은 만큼 바로 반영합니다.
 """)

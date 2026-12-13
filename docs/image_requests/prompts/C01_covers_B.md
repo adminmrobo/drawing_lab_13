@@ -19,7 +19,7 @@ Characters:
 Visual metaphor: a face that shows where its strength goes
 Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
 Mood: bright, friendly, curious
-No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult, modest outfits.
+No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult with an adult face, broadcast-safe (no nudity, no lingerie, no sexualized poses).
 ```
 
 ## 2. cover_07.webp
@@ -40,7 +40,7 @@ Characters:
 Visual metaphor: eyes and mouth telling different stories, all in play
 Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
 Mood: bright, friendly, curious
-No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult, modest outfits.
+No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult with an adult face, broadcast-safe (no nudity, no lingerie, no sexualized poses).
 ```
 
 ## 3. cover_08.webp
@@ -62,7 +62,7 @@ Characters:
 Visual metaphor: one symbol changes the whole feeling
 Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
 Mood: bright, friendly, curious
-No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult, modest outfits.
+No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult with an adult face, broadcast-safe (no nudity, no lingerie, no sexualized poses).
 ```
 
 ## 4. cover_09.webp
@@ -84,7 +84,7 @@ Characters:
 Visual metaphor: four people, four ways to smile
 Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
 Mood: bright, friendly, curious
-No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult, modest outfits.
+No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult with an adult face, broadcast-safe (no nudity, no lingerie, no sexualized poses).
 ```
 
 ## 5. cover_10.webp
@@ -104,7 +104,7 @@ Characters:
 Visual metaphor: finding the first thing that went wrong
 Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
 Mood: bright, friendly, curious
-No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult, modest outfits.
+No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult with an adult face, broadcast-safe (no nudity, no lingerie, no sexualized poses).
 ```
 
 ## 6. cover_11.webp
@@ -125,5 +125,5 @@ Characters:
 Visual metaphor: a mixing table for scenes and symbols
 Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
 Mood: bright, friendly, curious
-No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult, modest outfits.
+No text, no letters, no numbers, no logos, no weapons, no blood, no real brands, everyone an adult with an adult face, broadcast-safe (no nudity, no lingerie, no sexualized poses).
 ```
