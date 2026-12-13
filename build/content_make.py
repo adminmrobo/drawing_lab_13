@@ -86,7 +86,7 @@ T(5, 1, "haru", "반짝이며 우는 감동", "반짝임과 눈물을 섞은 A�
   [("A가 슬픔이 아니라 감동으로 읽히나", "#s1"), ("A에 반짝임과 눈물이 함께 있나", "#s1"), ("B가 슬픈 얼굴로 읽히나", None)], lay=UPPER)
 T(5, 2, "haru", "웃음과 잠 사이의 편안함", "반쯤 감은 눈과 풀린 입의 A와, 눈을 다 감은 B를 비교합니다.",
   "하루 — 온천 수건을 머리에 얹고 눈을 반쯤 감고 볼이 붉으며 입이 풀린 편안한 얼굴",
-  "blissfully relaxed in a hot spring (shoulders and up, towel on the head, modest): eyebrows and eye corners drooping, eyes half-closed, soft blush, lips loosely parted in a gentle smile, small flower symbols, steam",
+  "blissfully relaxed, soaking in a hot spring, submerged up to the shoulders, bare shoulders above the water (no clothes visible), water surface and steam cover everything below the shoulders, a folded towel on the head: eyebrows and eye corners drooping, eyes half-closed, soft blush, lips loosely parted in a gentle smile, small flower symbols, steam",
   "B — 원리 바꾸기: 눈을 다 감음", "하루 — 같은 장면에서 눈을 완전히 감은 얼굴", "the same hot spring scene but eyes fully closed and mouth closed, head tilted",
   [("A가 웃음과 잠 사이로 읽히나", "#s3"), ("B가 잠든 얼굴로 넘어갔나", "../03_rest.html#s3".replace("../", "")), ("어깨 위만 보이고 단정한가", None)])
 T(5, 3, "haru", "가벼운 부탁과 무거운 부탁", "웃음 바탕의 A(가벼운 부탁)와, 진지함 바탕의 B(무거운 부탁)를 비교합니다.",

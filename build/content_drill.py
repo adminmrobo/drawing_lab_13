@@ -115,7 +115,7 @@ D(5, 1, "haru", "존경의 감동", "반짝임 쪽(비율 1)의 감동과 감명
   [("a가 설렘처럼 보인다", "'awe, admiration'과 몸의 쏠림을 적습니다."), ("b가 슬프다", "'a faint smile, grateful'을 적습니다.")],
   "비율 0.5(반짝이며 우는 감동)도 만들어 세 장을 비교하세요.", lay=UPPER)
 D(5, 2, "haru", "몸의 편안함과 마음의 편안함", "온천의 편안함과 칭찬의 편안함을 만듭니다.", "3단계 두 갈래를 확인합니다.",
-  ("a — 몸(온천)", "하루 — 온천에서 수건을 머리에 얹고 눈을 반쯤 감은 얼굴(어깨 위만)", "relaxing in a hot spring (only head and shoulders visible, modest): towel on the head, eyes half-closed, brows drooping, soft blush, loose gentle smile, steam"),
+  ("a — 몸(온천)", "하루 — 온천에서 수건을 머리에 얹고 눈을 반쯤 감은 얼굴(어깨 위만)", "soaking in a hot spring, submerged up to the shoulders, bare shoulders above the water (no clothes visible), water surface and steam cover everything below the shoulders, a folded towel on the head: eyes half-closed, brows drooping, soft blush, loose gentle smile, steam"),
   ("b — 마음(칭찬)", "하루 — 칭찬을 받고 눈썹이 녹아내리듯 처진 얼굴", "melting with happiness after being praised: brows and eye corners drooping, eyes half-closed, soft blush, gentle smile, small flower symbols"),
   [("두 장 모두 웃음과 잠 사이인가", "#s3"), ("a가 단정한가(어깨 위만)", None), ("b에 꽃 기호가 있나", "#s3")],
   "a는 몸이 풀린 편안함, b는 마음이 풀린 편안함입니다.",
