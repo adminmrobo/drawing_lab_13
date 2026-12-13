@@ -1,9 +1,9 @@
 {
  "series": "구조 먼저 그리기 연구실 13 · 장면·풍부한 표정 편",
  "version": "v1.0",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "total_images": 172,
- "received": 0,
+ "received": 121,
  "covers": {
   "cover_index": {
    "file": "cover_index.webp",
@@ -77,5 +77,15 @@
    "alt": "연구실 표정 연습대 · 실전 연습장 — 픽셀풍 표지",
    "status": "그림 준비 중"
   }
+ },
+ "local_received": {
+  "engine": "Qwen-Image-Edit-2511 로컬(4단계)",
+  "count": 121,
+  "pending_regen": [
+   "m2_3a",
+   "m2_3b",
+   "m6_3b"
+  ],
+  "note": "설정 시트 베끼기로 다시 뽑는 중. d5_3a는 배경의 글자 찌꺼기를 지움"
  }
 }
