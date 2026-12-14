@@ -1,9 +1,9 @@
 {
  "series": "구조 먼저 그리기 연구실 13 · 장면·풍부한 표정 편",
  "version": "v1.0",
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "total_images": 172,
- "received": 121,
+ "received": 124,
  "covers": {
   "cover_index": {
    "file": "cover_index.webp",
@@ -79,13 +79,9 @@
   }
  },
  "local_received": {
-  "engine": "Qwen-Image-Edit-2511 로컬(4단계)",
-  "count": 121,
-  "pending_regen": [
-   "m2_3a",
-   "m2_3b",
-   "m6_3b"
-  ],
-  "note": "설정 시트 베끼기로 다시 뽑는 중. d5_3a는 배경의 글자 찌꺼기를 지움"
+  "engine": "Qwen-Image-2.1 로컬, 표정 2단계(1단계 인물·구도 → 2단계 표정만 고치기)",
+  "count": 124,
+  "pending_regen": [],
+  "note": "14장(d2_2b·d5_3a·d3_2a·d3_2b·m7_1a·m7_2a·m8_1a·d8_2a·m4_3b·f2_fail·m8_2b·m5_2a 등)은 다시 뽑은 후보 3장 가운데 골랐다. Qwen-Image-2.1은 연구·비상업 라이선스로, 개인 학술 사이트에만 쓴다"
  }
 }
