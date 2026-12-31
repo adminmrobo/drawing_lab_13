@@ -28,7 +28,15 @@ for k, v in PROMPTS.items():
     if k.startswith("cover"):
         refs = [r.strip() for r in ATTACH_OF[CONV_OF[k]].split(",")]
         keep = [r for r in refs if "pixel_style" in r or "fruitfly" in r or "jupanbot" in r] + [r for n, f in cast(p) for r in refs if f in r and ("anime_base" in r or f == "doctor")]
-        gpt.append(dict(key=k, size="1536x1024", refs=sorted(set(keep), key=keep.index)[:10], prompt=p, page=v[1], part=v[2], alt=v[3]))
+        keep = sorted(set(keep), key=keep.index)
+        # 참고 그림은 한 장에 5장까지(GPT 이미지 생성 한도). 넘치면 주판봇·초파리 단독 시트를 빼고,
+        # 둘의 모습은 이전 표지(pixel_style_ref_prev_cover.png)에서 따르게 한다.
+        for drop in ("jupanbot", "fruitfly"):
+            if len(keep) > 5:
+                keep = [r for r in keep if drop not in r]
+                L = p.split("\n"); L.insert(3, "The Fruit Fly and AbaBot follow their designs in the pixel-art lab reference image (the wide scene with easels).") if "follow their designs" not in p else None; p = "\n".join(L)
+        assert len(keep) <= 5, (k, keep)
+        gpt.append(dict(key=k, size="1536x1024", refs=keep, prompt=p, page=v[1], part=v[2], alt=v[3]))
     else:
         c = cast(p); refs = [f"refs/{f}_bust.png" for _, f in c]
         note = " ".join(f"Picture {i} is the reference for {n}." for i, (n, _) in enumerate(c, 1)) + " Use only the character design from the pictures; do not copy their layout or their smiling expression: every panel shows the expression written for it."
