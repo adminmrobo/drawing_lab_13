@@ -69,7 +69,7 @@ python3 build/check_pages.py      # 390px·1280px 넘침·콘솔 오류·깨진 
 python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
-그림은 모두 172장입니다. 직접 만들기·연습 과제·실패와 고친 그림 124장은 로컬 그림 모델 Qwen-Image-2.1로 만들어 `assets/img/{이름}.webp`로 넣었습니다(작업 꾸러미 `docs/local/`). 표지 12장과 본문 그림 36장은 아직 '그림 준비 중' 자리이며, 페이지와 실험은 그림 없이도 동작합니다.
+그림은 모두 172장입니다. 직접 만들기·연습 과제·실패와 고친 그림 124장은 로컬 그림 모델 Qwen-Image-2.1로 만들어 `assets/img/{이름}.webp`로 넣었습니다(작업 꾸러미 `docs/local/`). 표지 12장은 GPT 이미지로 만들어 넣었습니다(작업 꾸러미 `docs/gpt_jobs/`). 본문 그림 36장은 아직 '그림 준비 중' 자리이며, 페이지와 실험은 그림 없이도 동작합니다.
 
 캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다. 캐릭터 그림: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
 
@@ -142,7 +142,7 @@ python3 build/check_pages.py      # 390px·1280px 넘침·콘솔 오류·깨진 
 python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
-There are 172 images in total. The 124 images for hands-on practice, practice assignments, and failure-and-fix cases were made with the local image model Qwen-Image-2.1 and placed as `assets/img/{name}.webp` (work kit: `docs/local/`). The 12 cover images and 36 in-body images are still 'Image in preparation' placeholders; the pages and experiments work without images.
+There are 172 images in total. The 124 hands-on, practice-task, failed and fixed images were made with the local image model Qwen-Image-2.1 and added as `assets/img/{name}.webp` (job bundles in `docs/local/`). The 12 covers were made with GPT image generation (job bundle in `docs/gpt_jobs/`). The 36 body images are still 'Image in preparation' slots, and the pages and experiments work without images.
 
 Character names, settings, and images may not be used without the permission of the copyright holder, Ahn Sangsun. Character images: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
 
@@ -215,7 +215,7 @@ python3 build/check_pages.py      # 390px·1280px 넘침·콘솔 오류·깨진 
 python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
-图片共172张。直接制作、练习作业、失败与修正的图片共124张，使用本地图像模型Qwen-Image-2.1制作，并以`assets/img/{name}.webp`形式嵌入（工作包 `docs/local/`）。封面12张与正文图36张仍为「图片准备中」占位，页面与实验即使没有图片也可运行。
+图片共172张。124张亲手制作、练习题、失败与修正的图片用本地图像模型Qwen-Image-2.1制作，并以 `assets/img/{name}.webp` 放入（作业包在 `docs/local/`）。12张封面用GPT图像生成制作（作业包在 `docs/gpt_jobs/`）。36张正文图片仍是'图片准备中'的位置，页面和实验没有图片也能运行。
 
 角色名称、设定与图片未经著作权人 Ahn Sangsun 许可，不得使用。角色图片：[fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
 
@@ -288,7 +288,7 @@ python3 build/check_pages.py      # 390px·1280px 넘침·콘솔 오류·깨진 
 python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
-画像は全部で172枚です。直接作る・練習課題・失敗と修正の画像124枚は、ローカル画像モデルQwen-Image-2.1で作り、`assets/img/{名前}.webp`に入れました（作業パッケージ `docs/local/`）。表紙12枚と本文の画像36枚はまだ「画像準備中」の場所で、ページと実験は画像がなくても動作します。
+絵は全部で172枚です。自分で作る・練習課題・失敗と直した絵の124枚は、ローカル画像モデルQwen-Image-2.1で作り、`assets/img/{name}.webp` として入れました（作業パッケージは `docs/local/`）。表紙12枚はGPTの画像生成で作って入れました（作業パッケージは `docs/gpt_jobs/`）。本文の絵36枚はまだ'画像準備中'の場所で、ページと実験は絵がなくても動きます。
 
 キャラクター名・設定・絵は、著作権者であるAhn Sangsunの許可なく使用することはできません。キャラクター画像: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
 
@@ -361,7 +361,7 @@ python3 build/check_pages.py      # 390px·1280px 넘침·콘솔 오류·깨진 
 python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
-Jami 172 ta rasm bor. Oʻzingiz yaratish, mashq topshiriqlari hamda xato va tuzatilgan variantlarga oid 124 ta rasm lokal rasm modeli Qwen-Image-2.1 da yaratilib, `assets/img/{nom}.webp` koʻrinishida joylandi (ish toʻplami `docs/local/`). 12 ta muqova va matndagi 36 ta rasm oʻrnida hozircha 'Rasm tayyorlanmoqda' yozuvi turibdi, sahifalar va tajribalar esa rasmlarsiz ham ishlaydi.
+Rasmlar jami 172 ta. Oʻzingiz yasash, mashq topshiriqlari, xato va tuzatilgan 124 ta rasm mahalliy Qwen-Image-2.1 modeli bilan yasalib, `assets/img/{name}.webp` sifatida qoʻshildi (ish toʻplamlari `docs/local/` da). 12 ta muqova GPT rasm yaratish orqali yasalib qoʻshildi (ish toʻplami `docs/gpt_jobs/` da). Asosiy matndagi 36 ta rasm hali 'Rasm tayyorlanmoqda' oʻrnida turibdi, sahifa va tajribalar esa rasmsiz ham ishlaydi.
 
 Personaj nomlari, ularning tavsifi va rasmlaridan mualliflik huquqi egasi Ahn Sangsun ruxsatisiz foydalanib boʻlmaydi. Personaj rasmlari: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
 
@@ -434,7 +434,7 @@ python3 build/check_pages.py      # 390px·1280px 넘침·콘솔 오류·깨진 
 python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
-Всего 172 картинки. 124 картинки для самостоятельной сборки, упражнений, ошибок и их исправлений сделаны локальной графической моделью Qwen-Image-2.1 и добавлены как `assets/img/{имя}.webp` (рабочий комплект `docs/local/`). 12 обложек и 36 картинок в тексте пока заняты заглушкой «Изображение готовится», а страницы и опыты работают и без картинок.
+Всего изображений 172. 124 изображения из практики, упражнений, ошибок и исправлений сделаны локальной моделью Qwen-Image-2.1 и добавлены как `assets/img/{name}.webp` (пакеты заданий в `docs/local/`). 12 обложек сделаны генерацией изображений GPT (пакет заданий в `docs/gpt_jobs/`). 36 изображений основного текста пока остаются местами 'Изображение готовится', а страницы и опыты работают и без изображений.
 
 Имена, описания и изображения персонажей нельзя использовать без разрешения правообладателя Ahn Sangsun. Изображения персонажей: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
 
@@ -507,6 +507,6 @@ python3 build/check_pages.py      # 390px·1280px 넘침·콘솔 오류·깨진 
 python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
-Tổng cộng có 172 hình. 124 hình cho phần tự làm, bài luyện tập, lỗi và hình đã sửa được tạo bằng mô hình hình ảnh chạy cục bộ Qwen-Image-2.1 và đưa vào dưới dạng `assets/img/{tên}.webp` (gói công việc `docs/local/`). 12 hình bìa và 36 hình trong bài vẫn là ô 'Hình đang chuẩn bị', trang và thí nghiệm vẫn hoạt động khi chưa có hình.
+Tổng cộng có 172 hình. 124 hình tự tạo, bài tập, lỗi và bản sửa được tạo bằng mô hình ảnh cục bộ Qwen-Image-2.1 và đưa vào dưới dạng `assets/img/{name}.webp` (gói công việc ở `docs/local/`). 12 ảnh bìa được tạo bằng GPT tạo ảnh (gói công việc ở `docs/gpt_jobs/`). 36 hình trong bài vẫn là vị trí 'Hình đang chuẩn bị', còn trang và các thí nghiệm vẫn chạy khi chưa có hình.
 
 Không được sử dụng tên, thiết lập và hình vẽ nhân vật khi chưa có sự cho phép của Ahn Sangsun, chủ sở hữu bản quyền. Hình nhân vật: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
