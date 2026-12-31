@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+dist/
+langpack/
+_panels_src.html

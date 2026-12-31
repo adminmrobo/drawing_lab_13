@@ -6,7 +6,7 @@ async def main(shots=False):
         b=await p.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox"])
         bad=0
         for w in (390,1280):
-            pg=await b.new_page(viewport={"width":w,"height":900});await pg.route('**/fonts.g*/**',lambda r: r.abort())
+            pg=await b.new_page(viewport={"width":w,"height":900},locale="ko-KR");await pg.route('**/fonts.g*/**',lambda r: r.abort())
             errs=[];pg.on("pageerror",lambda e: errs.append(str(e)));pg.on("console",lambda m: errs.append(m.text) if m.type=="error" else None)
             for u in PAGES:
                 errs.clear();await pg.goto("http://localhost:8765/"+u);await pg.wait_for_timeout(1500)

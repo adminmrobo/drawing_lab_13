@@ -1,0 +1,650 @@
+{
+ "01_romance.html": {
+  "see": "쑥스러워하는 얼굴입니다. 볼이 붉고 시선이 옆으로 비켜 갑니다.",
+  "try": "하나씩 조절하기에서 홍조를 0부터 끝까지 움직여, 부끄러움의 크기가 어떻게 달라지는지 보세요.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "01_romance_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7Imd4IjowLjYsImJ0IjotMC41NSwiYmgiOjAuMjUsIm1vIjowLjMsIm13IjoxLjA1LCJtYyI6MC4zNSwid3YiOjAuMzUsImJsIjowLjksImh0Ijo4fSwidG9wIjoidGVlIiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiI2M4YzZkNCIsImJvdCI6IiM2MDYxNmEiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNiOWEzZGMiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTQiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "01_romance_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsiZ3giOjAuNTUsImJ0IjotMC41LCJiaCI6MC4yLCJtbyI6MC4zLCJtdyI6MS4wNSwibWMiOjAuOCwiYmwiOjAuOSwiaHIiOjR9LCJ0b3AiOiJtYWlkIiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiJjYXJkaWdhbiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjZmJmYWY4IiwiYm90IjoiIzhmOGE5YyIsIm91dGVyIjoiI2NmOWQ2MiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzZkM2YyYyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "01_romance_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsiZ3giOjAuNiwiYnQiOi0wLjU1LCJiaCI6MC4yNSwibW8iOjAuMywibXciOjEuMDUsIm1jIjowLjM1LCJ3diI6MC4zNSwiYmwiOjAuOSwiaHQiOjh9LCJ0b3AiOiJtYWlkYiIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzNDMxM2IiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjMmMyYTMzIiwidGllIjoiIzg1ODI4ZSJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE0IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "01_romance_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLjgsIm9yIjowLjgsImd4IjowLjYsImJ0IjotMC41NSwiYmgiOjAuMSwibW8iOjAuMywibXciOjEuMDUsIm1jIjowLjgsImJsIjowLjYsImh0Ijo4fSwidG9wIjoic2hpcnQiLCJib3QiOiJzbGFja3MiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjOTc5MDhmIiwiYm90IjoiIzMzMzQzZiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzJjMmEzMyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "01_romance_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJneCI6MC42LCJidCI6LTAuNTUsImJoIjowLjI1LCJtbyI6MC4zLCJtdyI6MS4wNSwibWMiOjAuMzUsInd2IjowLjM1LCJibCI6MC45LCJodCI6OH0sInRvcCI6InN1aXQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjMzgzYjYwIiwiYm90IjoiIzNjM2Y1MiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2U5ZTllZiIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "01_romance_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJneCI6MC42LCJidCI6LTAuNTUsImJoIjowLjI1LCJtbyI6MC4zLCJtdyI6MS4wNSwibWMiOjAuMzUsInd2IjowLjM1LCJibCI6MC45LCJodCI6OH0sInRvcCI6InN1aXQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjMzgzYjYwIiwiYm90IjoiIzNjM2Y1MiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2U5ZTllZiIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "01_romance_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJneCI6MC42LCJidCI6LTAuNTUsImJoIjowLjI1LCJtbyI6MC4zLCJtdyI6MS4wNSwibWMiOjAuMzUsInd2IjowLjM1LCJibCI6MC45LCJodCI6OH0sInRvcCI6InN1aXQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjMzgzYjYwIiwiYm90IjoiIzNjM2Y1MiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2U5ZTllZiIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "A bashful face. The cheeks are red and the eyes slip to the side.",
+    "In \"Adjust one by one\", move \"Blush\" from 0 to the end and see how the size of the embarrassment changes."
+   ],
+   "zh": [
+    "害羞的脸。脸颊泛红，视线移向一旁。",
+    "在“逐项调整”中把“红晕”从 0 拉到最大，看害羞的程度如何变化。"
+   ],
+   "ja": [
+    "照れている顔です。頬が赤く、視線が横にそれています。",
+    "「一つずつ調節する」で「赤らみ」を0から最後まで動かし、恥ずかしさの大きさがどう変わるか見てください。"
+   ],
+   "uz": [
+    "Uyalayotgan yuz. Yonoqlar qizargan, nigoh yon tomonga qochgan.",
+    "«Birma-bir sozlash»da «Qizarish»ni 0 dan oxirigacha surib, uyalish darajasi qanday oʻzgarishini koʻring."
+   ],
+   "ru": [
+    "Смущённое лицо. Щёки покраснели, взгляд уходит в сторону.",
+    "В «Настроить по отдельности» ведите «Румянец» от 0 до конца и посмотрите, как меняется сила смущения."
+   ],
+   "vi": [
+    "Khuôn mặt ngượng ngùng. Má ửng đỏ và ánh mắt lảng sang một bên.",
+    "Ở \"Chỉnh từng phần\", kéo \"Ửng hồng\" từ 0 đến hết để xem mức độ ngượng thay đổi thế nào."
+   ]
+  }
+ },
+ "02_food.html": {
+  "see": "눈을 반짝이며 입을 크게 벌린 얼굴입니다. 음식은 인형에 없지만, 맛있는 것을 앞에 둔 표정으로 읽힙니다.",
+  "try": "하나씩 조절하기에서 입 벌리기를 줄여, 입을 다물어도 맛있어 보이는지 확인해 보세요.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "02_food_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjoxLjIsIm9yIjoxLjIsImlyIjoxLjEyLCJiaCI6MC44LCJtbyI6MC44LCJtdyI6MS4xNSwibWMiOjAuOSwiYmwiOjAuOCwic3AiOjF9LCJ0b3AiOiJ0ZWUiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjYzhjNmQ0IiwiYm90IjoiIzYwNjE2YSIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2I5YTNkYyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxOSIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "02_food_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjEuMiwib3IiOjEuMiwiaXIiOjEuMTIsImJoIjowLjgsIm1vIjowLjgsIm13IjoxLjE1LCJtYyI6MC45LCJibCI6MC44LCJzcCI6MX0sInRvcCI6Im1haWQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6ImNhcmRpZ2FuIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNmYmZhZjgiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjY2Y5ZDYyIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjNmQzZjJjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE5IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "02_food_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjEuMiwib3IiOjEuMiwiaXIiOjEuMTIsImJoIjowLjgsIm1vIjowLjgsIm13IjoxLjE1LCJtYyI6MC45LCJibCI6MC44LCJzcCI6MX0sInRvcCI6Im1haWRiIiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoibG9hZmVycyIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM0MzEzYiIsImJvdCI6IiM4ZjhhOWMiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiMyYzJhMzMiLCJ0aWUiOiIjODU4MjhlIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTkiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "02_food_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjoxLjE1LCJvciI6MS4xNSwiaXIiOjAuOSwiYmgiOjAuNiwibW8iOjAuNzUsIm13IjoxLjA1LCJtYyI6MC45LCJibCI6MC4zNSwic3AiOjF9LCJ0b3AiOiJzaGlydCIsImJvdCI6InNsYWNrcyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiM5NzkwOGYiLCJib3QiOiIjMzMzNDNmIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjMmMyYTMzIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE5IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "02_food_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS4yLCJvciI6MS4yLCJpciI6MS4xMiwiYmgiOjAuOCwibW8iOjAuOCwibXciOjEuMTUsIm1jIjowLjksImJsIjowLjgsInNwIjoxfSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE5IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "02_food_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS4yLCJvciI6MS4yLCJpciI6MS4xMiwiYmgiOjAuOCwibW8iOjAuOCwibXciOjEuMTUsIm1jIjowLjksImJsIjowLjgsInNwIjoxfSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE5IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "02_food_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS4yLCJvciI6MS4yLCJpciI6MS4xMiwiYmgiOjAuOCwibW8iOjAuOCwibXciOjEuMTUsIm1jIjowLjksImJsIjowLjgsInNwIjoxfSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE5IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "A face with sparkling eyes and a wide-open mouth. The doll has no food, but it reads as a face in front of something tasty.",
+    "In \"Adjust one by one\", reduce the mouth's \"Open\" and check whether it still looks tasty with the mouth closed."
+   ],
+   "zh": [
+    "眼睛发亮、嘴张得很大的脸。人偶没有食物，但看起来像面对美味时的表情。",
+    "在“逐项调整”中减小嘴的“张开”，确认闭着嘴是否仍显得好吃。"
+   ],
+   "ja": [
+    "目を輝かせ、口を大きく開けた顔です。人形に食べ物はありませんが、おいしいものを前にした表情に見えます。",
+    "「一つずつ調節する」で口の「開き」を小さくし、口を閉じてもおいしそうに見えるか確かめてください。"
+   ],
+   "uz": [
+    "Koʻzlari chaqnab, ogʻzi katta ochilgan yuz. Qoʻgʻirchoqda taom yoʻq, lekin mazali narsa oldidagi ifoda boʻlib oʻqiladi.",
+    "«Birma-bir sozlash»da ogʻiz «Ochilishi»ni kamaytirib, ogʻiz yopiq holda ham mazali koʻrinadimi, tekshiring."
+   ],
+   "ru": [
+    "Лицо с сияющими глазами и широко открытым ртом. Еды у куклы нет, но выражение читается как «передо мной что-то вкусное».",
+    "В «Настроить по отдельности» уменьшите «Открытие» рта и проверьте, выглядит ли лицо «вкусно» с закрытым ртом."
+   ],
+   "vi": [
+    "Khuôn mặt mắt lấp lánh, miệng mở to. Búp bê không có đồ ăn, nhưng vẫn đọc ra là vẻ mặt trước món ngon.",
+    "Ở \"Chỉnh từng phần\", giảm \"Độ mở\" của miệng và kiểm tra xem ngậm miệng thì trông còn ngon không."
+   ]
+  }
+ },
+ "03_rest.html": {
+  "see": "졸린 얼굴입니다. 눈꺼풀이 내려오고 입에서 힘이 빠졌습니다.",
+  "try": "세기를 30%에서 130%까지 천천히 올리며, 피곤이 쌓일수록 어느 부품이 먼저 가라앉는지 보세요.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "03_rest_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLjI2LCJvciI6MC4yNiwiYXIiOi0wLjgsImd5IjotMC4zLCJidCI6LTAuMjUsImJoIjotMC4xLCJtbyI6MC4zMiwibXciOjAuNTUsIm1jIjowLCJobiI6NSwiaHIiOjl9LCJ0b3AiOiJ0ZWUiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjYzhjNmQ0IiwiYm90IjoiIzYwNjE2YSIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2I5YTNkYyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNyIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "03_rest_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjAuMjYsIm9yIjowLjI2LCJhciI6LTAuOCwiZ3kiOi0wLjMsImJ0IjotMC4yNSwiYmgiOi0wLjEsIm1vIjowLjMyLCJtdyI6MC41NSwibWMiOjAsImhuIjo1LCJociI6OX0sInRvcCI6Im1haWQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6ImNhcmRpZ2FuIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNmYmZhZjgiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjY2Y5ZDYyIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjNmQzZjJjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE3IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "03_rest_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjAuMjIsIm9yIjowLjIyLCJhciI6LTAuOCwiYnQiOi0wLjI1LCJtbyI6MC41NSwibXciOjAuNjUsIm1jIjowLCJibCI6MC40LCJ0ZSI6MC4zLCJobiI6NCwiaHIiOjZ9LCJ0b3AiOiJtYWlkYiIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzNDMxM2IiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjMmMyYTMzIiwidGllIjoiIzg1ODI4ZSJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE3IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "03_rest_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLCJvciI6MCwiYXIiOi0wLjYsImJ0IjotMC41LCJiaCI6MC4xLCJtbyI6MC42LCJtdyI6MC42LCJtYyI6MCwidGUiOjAuMjUsImhyIjo2fSwidG9wIjoic2hpcnQiLCJib3QiOiJzbGFja3MiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjOTc5MDhmIiwiYm90IjoiIzMzMzQzZiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzJjMmEzMyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNyIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "03_rest_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC4yNiwib3IiOjAuMjYsImFyIjotMC44LCJneSI6LTAuMywiYnQiOi0wLjI1LCJiaCI6LTAuMSwibW8iOjAuMzIsIm13IjowLjU1LCJtYyI6MCwiaG4iOjUsImhyIjo5fSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE3IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "03_rest_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC4yNiwib3IiOjAuMjYsImFyIjotMC44LCJneSI6LTAuMywiYnQiOi0wLjI1LCJiaCI6LTAuMSwibW8iOjAuMzIsIm13IjowLjU1LCJtYyI6MCwiaG4iOjUsImhyIjo5fSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE3IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "03_rest_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC4yNiwib3IiOjAuMjYsImFyIjotMC44LCJneSI6LTAuMywiYnQiOi0wLjI1LCJiaCI6LTAuMSwibW8iOjAuMzIsIm13IjowLjU1LCJtYyI6MCwiaG4iOjUsImhyIjo5fSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE3IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "A sleepy face. The eyelids have dropped and the mouth has gone slack.",
+    "Raise \"Strength\" slowly from 30% to 130% and see which part sinks first as tiredness builds."
+   ],
+   "zh": [
+    "犯困的脸。眼皮垂下，嘴也没了力气。",
+    "把“强度”从 30% 慢慢升到 130%，看疲劳加重时哪个部位最先沉下去。"
+   ],
+   "ja": [
+    "眠そうな顔です。まぶたが下がり、口から力が抜けています。",
+    "「強さ」を30%から130%までゆっくり上げ、疲れがたまるほどどの部分が先に沈むか見てください。"
+   ],
+   "uz": [
+    "Uyqusiragan yuz. Qovoqlar tushgan, ogʻizdan kuch ketgan.",
+    "«Kuchi»ni 30% dan 130% gacha sekin oshirib, charchoq ortgani sari qaysi qism birinchi boʻshashishini koʻring."
+   ],
+   "ru": [
+    "Сонное лицо. Веки опустились, рот расслаблен.",
+    "Медленно поднимайте «Силу» от 30% до 130% и смотрите, какая часть лица «оседает» первой, когда усталость растёт."
+   ],
+   "vi": [
+    "Khuôn mặt buồn ngủ. Mí mắt sụp xuống và miệng thả lỏng.",
+    "Tăng từ từ \"Cường độ\" từ 30% đến 130% và xem khi mệt dần thì bộ phận nào chùng xuống trước."
+   ]
+  }
+ },
+ "04_positive1.html": {
+  "see": "뿌듯해하는 얼굴입니다. 입꼬리가 올라가고 눈꺼풀이 내려왔습니다. 모아는 눈을 감고 웃습니다.",
+  "try": "하나씩 조절하기에서 숙이기를 움직여 턱을 들어 보세요. 우쭐한 느낌이 얼마나 커지는지 확인합니다.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "04_positive1_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLjUsIm9yIjowLjUsImJoIjowLjM1LCJiYSI6MC4xNSwibWMiOjEsIm14IjowLjE1LCJibCI6MC40LCJsbCI6MC4yNSwiaG4iOi03LCJociI6NH0sInRvcCI6InRlZSIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNjOGM2ZDQiLCJib3QiOiIjNjA2MTZhIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjYjlhM2RjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE2IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "04_positive1_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjAsIm9yIjowLCJhciI6MC45LCJiaCI6MC4zLCJtYyI6MC45NSwiYmwiOjAuNn0sInRvcCI6Im1haWQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6ImNhcmRpZ2FuIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNmYmZhZjgiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjY2Y5ZDYyIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjNmQzZjJjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE2IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "04_positive1_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjAuOSwib3IiOjAuOSwiYmgiOjAuMiwibXciOjEuMDUsIm1jIjoxLCJibCI6MC41LCJsbCI6MC4yLCJociI6LTZ9LCJ0b3AiOiJtYWlkYiIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzNDMxM2IiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjMmMyYTMzIiwidGllIjoiIzg1ODI4ZSJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE2IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "04_positive1_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLjcsIm9yIjowLjcsImJoIjowLjEsImJhIjowLjMsIm13IjowLjk1LCJtYyI6MC44NSwibXgiOjAuMiwibGwiOjAuMTUsImhyIjo1fSwidG9wIjoic2hpcnQiLCJib3QiOiJzbGFja3MiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjOTc5MDhmIiwiYm90IjoiIzMzMzQzZiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzJjMmEzMyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNiIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "04_positive1_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC41LCJvciI6MC41LCJiaCI6MC4zNSwiYmEiOjAuMTUsIm1jIjoxLCJteCI6MC4xNSwiYmwiOjAuNCwibGwiOjAuMjUsImhuIjotNywiaHIiOjR9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTYiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "04_positive1_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC41LCJvciI6MC41LCJiaCI6MC4zNSwiYmEiOjAuMTUsIm1jIjoxLCJteCI6MC4xNSwiYmwiOjAuNCwibGwiOjAuMjUsImhuIjotNywiaHIiOjR9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTYiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "04_positive1_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC41LCJvciI6MC41LCJiaCI6MC4zNSwiYmEiOjAuMTUsIm1jIjoxLCJteCI6MC4xNSwiYmwiOjAuNCwibGwiOjAuMjUsImhuIjotNywiaHIiOjR9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTYiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "A proud face. The mouth corners are up and the eyelids are lowered. Moa smiles with her eyes closed.",
+    "In \"Adjust one by one\", move \"Nod\" to lift the chin and check how much smugger the face looks."
+   ],
+   "zh": [
+    "得意的脸。嘴角上扬，眼皮垂下。茉雅闭着眼笑。",
+    "在“逐项调整”中移动“低头”把下巴抬起来，确认得意的感觉增加了多少。"
+   ],
+   "ja": [
+    "誇らしげな顔です。口角が上がり、まぶたが下がっています。モアは目を閉じて笑います。",
+    "「一つずつ調節する」で「うつむき」を動かしてあごを上げ、得意げな感じがどれだけ強まるか確かめてください。"
+   ],
+   "uz": [
+    "Mamnun yuz. Ogʻiz burchaklari koʻtarilgan, qovoqlar tushgan. Moa koʻzini yumib jilmayadi.",
+    "«Birma-bir sozlash»da «Egish»ni surib iyakni koʻtaring va gerdayish hissi qanchalik kuchayishini tekshiring."
+   ],
+   "ru": [
+    "Довольное собой лицо. Уголки рта подняты, веки опущены. Моа улыбается с закрытыми глазами.",
+    "В «Настроить по отдельности» двигайте «Наклон вперёд», чтобы поднять подбородок, и проверьте, насколько сильнее становится самодовольство."
+   ],
+   "vi": [
+    "Khuôn mặt hãnh diện. Khóe miệng nhếch lên và mí mắt hạ xuống. Moa nhắm mắt cười.",
+    "Ở \"Chỉnh từng phần\", kéo \"Cúi\" để nâng cằm lên và kiểm tra vẻ đắc ý tăng thêm bao nhiêu."
+   ]
+  }
+ },
+ "05_positive2.html": {
+  "see": "눈물을 쏟는 얼굴입니다. 입꼬리가 내려가 있어 감동보다 울음으로 읽힙니다.",
+  "try": "하나씩 조절하기에서 입꼬리를 올려 보세요. 같은 눈물이 감동의 눈물로 바뀌는지 확인합니다.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "05_positive2_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7ImJ0IjotMSwiYmgiOjAuMywibW8iOjAuNzUsIm13IjoxLjA1LCJtYyI6LTAuNywid3YiOjAuNCwiYmwiOjAuNCwidGUiOjEsInNxIjoxLCJobiI6LTN9LCJ0b3AiOiJ0ZWUiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjYzhjNmQ0IiwiYm90IjoiIzYwNjE2YSIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2I5YTNkYyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUyMSIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "05_positive2_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsiYnQiOi0xLCJiaCI6MC4zLCJtbyI6MC43NSwibXciOjEuMDUsIm1jIjotMC43LCJ3diI6MC40LCJibCI6MC40LCJ0ZSI6MSwic3EiOjEsImhuIjotM30sInRvcCI6Im1haWQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6ImNhcmRpZ2FuIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNmYmZhZjgiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjY2Y5ZDYyIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjNmQzZjJjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIxIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "05_positive2_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsiYnQiOi0xLCJiaCI6MC4zLCJtbyI6MC43NSwibXciOjEuMDUsIm1jIjotMC43LCJ3diI6MC40LCJibCI6MC40LCJ0ZSI6MSwic3EiOjEsImhuIjotM30sInRvcCI6Im1haWRiIiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoibG9hZmVycyIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM0MzEzYiIsImJvdCI6IiM4ZjhhOWMiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiMyYzJhMzMiLCJ0aWUiOiIjODU4MjhlIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMjEiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "05_positive2_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLCJvciI6MCwiYXIiOi0wLjYsImJ0IjotMSwiYmgiOjAuMiwibW8iOjAuOCwibXciOjEuMDUsIm1jIjotMC43LCJ3diI6MC4zLCJibCI6MC4zLCJ0ZSI6MX0sInRvcCI6InNoaXJ0IiwiYm90Ijoic2xhY2tzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoibG9hZmVycyIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzk3OTA4ZiIsImJvdCI6IiMzMzM0M2YiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiMyYzJhMzMiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMjEiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "05_positive2_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJidCI6LTEsImJoIjowLjMsIm1vIjowLjc1LCJtdyI6MS4wNSwibWMiOi0wLjcsInd2IjowLjQsImJsIjowLjQsInRlIjoxLCJzcSI6MSwiaG4iOi0zfSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIxIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "05_positive2_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJidCI6LTEsImJoIjowLjMsIm1vIjowLjc1LCJtdyI6MS4wNSwibWMiOi0wLjcsInd2IjowLjQsImJsIjowLjQsInRlIjoxLCJzcSI6MSwiaG4iOi0zfSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIxIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "05_positive2_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJidCI6LTEsImJoIjowLjMsIm1vIjowLjc1LCJtdyI6MS4wNSwibWMiOi0wLjcsInd2IjowLjQsImJsIjowLjQsInRlIjoxLCJzcSI6MSwiaG4iOi0zfSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIxIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "A face pouring tears. The mouth corners are down, so it reads as crying rather than being moved.",
+    "In \"Adjust one by one\", raise the mouth \"Corners\". Check whether the same tears turn into tears of being moved."
+   ],
+   "zh": [
+    "泪流满面的脸。嘴角下垂，所以看起来是哭而不是感动。",
+    "在“逐项调整”中把“嘴角”抬高，确认同样的眼泪是否变成感动的眼泪。"
+   ],
+   "ja": [
+    "涙をこぼす顔です。口角が下がっているので、感動より泣き顔に見えます。",
+    "「一つずつ調節する」で「口角」を上げてみてください。同じ涙が感動の涙に変わるか確かめます。"
+   ],
+   "uz": [
+    "Koʻz yoshi toʻkayotgan yuz. Ogʻiz burchaklari pastga tushgani uchun taʼsirlanish emas, yigʻi boʻlib oʻqiladi.",
+    "«Birma-bir sozlash»da ogʻiz «Burchaklari»ni koʻtaring. Oʻsha koʻz yoshi taʼsirlanish koʻz yoshiga aylanadimi, tekshiring."
+   ],
+   "ru": [
+    "Лицо в слезах. Уголки рта опущены, поэтому читается плач, а не растроганность.",
+    "В «Настроить по отдельности» поднимите «Уголки» рта и проверьте, превращаются ли те же слёзы в слёзы растроганности."
+   ],
+   "vi": [
+    "Khuôn mặt giàn giụa nước mắt. Khóe miệng trễ xuống nên đọc ra là khóc chứ không phải xúc động.",
+    "Ở \"Chỉnh từng phần\", nâng \"Khóe miệng\" lên. Kiểm tra xem cùng dòng nước mắt ấy có thành nước mắt xúc động không."
+   ]
+  }
+ },
+ "06_negative1.html": {
+  "see": "난처한 얼굴입니다. 눈동자가 작아지고 눈썹이 처졌습니다. 땀방울은 인형에 없습니다.",
+  "try": "표정에서 식은땀과 당황을 번갈아 눌러, 힘이 빠진 얼굴과 힘이 들어간 얼굴을 견주어 보세요.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "06_negative1_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLjgsIm9yIjowLjgsImlyIjowLjM2LCJidCI6LTAuNiwiYmgiOjAuMSwibXciOjAuNzUsIm1jIjotMC4zNSwic2giOjAuMzV9LCJ0b3AiOiJ0ZWUiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjYzhjNmQ0IiwiYm90IjoiIzYwNjE2YSIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2I5YTNkYyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUyMCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "06_negative1_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjAuOCwib3IiOjAuOCwiaXIiOjAuMzYsImJ0IjotMC42LCJiaCI6MC4xLCJtdyI6MC43NSwibWMiOi0wLjM1LCJzaCI6MC4zNX0sInRvcCI6Im1haWQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6ImNhcmRpZ2FuIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNmYmZhZjgiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjY2Y5ZDYyIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjNmQzZjJjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIwIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "06_negative1_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjAuNTUsIm9yIjowLjU1LCJidCI6LTAuMywiYmgiOjAuMSwibXciOjAuNiwibWMiOi0wLjJ9LCJ0b3AiOiJtYWlkYiIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzNDMxM2IiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjMmMyYTMzIiwidGllIjoiIzg1ODI4ZSJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIwIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "06_negative1_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLjUsIm9yIjowLjUsImJ0IjotMC4zLCJiaCI6MC4wNSwibXciOjAuNzUsIm1jIjotMC40fSwidG9wIjoic2hpcnQiLCJib3QiOiJzbGFja3MiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjOTc5MDhmIiwiYm90IjoiIzMzMzQzZiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzJjMmEzMyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUyMCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "06_negative1_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC44LCJvciI6MC44LCJpciI6MC4zNiwiYnQiOi0wLjYsImJoIjowLjEsIm13IjowLjc1LCJtYyI6LTAuMzUsInNoIjowLjM1fSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIwIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "06_negative1_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC44LCJvciI6MC44LCJpciI6MC4zNiwiYnQiOi0wLjYsImJoIjowLjEsIm13IjowLjc1LCJtYyI6LTAuMzUsInNoIjowLjM1fSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIwIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "06_negative1_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC44LCJvciI6MC44LCJpciI6MC4zNiwiYnQiOi0wLjYsImJoIjowLjEsIm13IjowLjc1LCJtYyI6LTAuMzUsInNoIjowLjM1fSwidG9wIjoic3VpdCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzODNiNjAiLCJib3QiOiIjM2MzZjUyIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjZTllOWVmIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTIwIiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "An awkward face. The irises have shrunk and the eyebrows droop. The doll has no sweat drops.",
+    "Switch between \"Cold sweat\" and \"Flustered\" and compare a face that has lost its strength with one that is tense."
+   ],
+   "zh": [
+    "为难的脸。瞳孔变小，眉毛下垂。人偶没有汗珠。",
+    "交替点击“冷汗”和“慌张”，比较泄了力的脸和绷着劲的脸。"
+   ],
+   "ja": [
+    "困った顔です。瞳が小さくなり、眉が下がっています。汗のしずくは人形にありません。",
+    "表情で「冷や汗」と「うろたえ」を交互に押し、力が抜けた顔と力が入った顔を比べてください。"
+   ],
+   "uz": [
+    "Noqulay ahvoldagi yuz. Qorachiqlar kichraygan, qoshlar osilgan. Qoʻgʻirchoqda ter tomchilari yoʻq.",
+    "«Sovuq ter» va «Sarosima»ni navbatma-navbat bosib, kuchi ketgan yuz bilan taranglashgan yuzni solishtiring."
+   ],
+   "ru": [
+    "Неловкое лицо. Радужки уменьшились, брови опустились. Капель пота у куклы нет.",
+    "Переключайте «Холодный пот» и «Растерянность» и сравните расслабленное лицо с напряжённым."
+   ],
+   "vi": [
+    "Khuôn mặt khó xử. Tròng mắt thu nhỏ và lông mày rũ xuống. Búp bê không có giọt mồ hôi.",
+    "Bấm luân phiên \"Toát mồ hôi\" và \"Bối rối\" để so sánh khuôn mặt mất sức với khuôn mặt gồng sức."
+   ]
+  }
+ },
+ "07_negative2.html": {
+  "see": "당황한 얼굴입니다. 눈썹이 떠오르고 입이 물결처럼 떨립니다.",
+  "try": "하나씩 조절하기에서 시선 좌우를 끝까지 움직여, 눈이 달아나면 얼버무리는 얼굴로 바뀌는지 보세요.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "07_negative2_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjoxLjI1LCJvciI6MS4yNSwiaXIiOjAuNiwiZ3giOjAuMjUsImJ0IjotMC42LCJiaCI6MC42LCJtbyI6MC4zNSwibWMiOi0wLjMsInd2IjoxLCJibCI6MX0sInRvcCI6InRlZSIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNjOGM2ZDQiLCJib3QiOiIjNjA2MTZhIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjYjlhM2RjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE1IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "07_negative2_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjEuMjUsIm9yIjoxLjI1LCJpciI6MC42LCJneCI6MC4yNSwiYnQiOi0wLjYsImJoIjowLjYsIm1vIjowLjM1LCJtYyI6LTAuMywid3YiOjEsImJsIjoxfSwidG9wIjoibWFpZCIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiY2FyZGlnYW4iLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoibG9hZmVycyIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiI2ZiZmFmOCIsImJvdCI6IiM4ZjhhOWMiLCJvdXRlciI6IiNjZjlkNjIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiM2ZDNmMmMiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTUiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "07_negative2_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjEuMjUsIm9yIjoxLjI1LCJpciI6MC42LCJneCI6MC4yNSwiYnQiOi0wLjYsImJoIjowLjYsIm1vIjowLjM1LCJtYyI6LTAuMywid3YiOjEsImJsIjoxfSwidG9wIjoibWFpZGIiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjMzQzMTNiIiwiYm90IjoiIzhmOGE5YyIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzJjMmEzMyIsInRpZSI6IiM4NTgyOGUifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNSIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "07_negative2_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjoxLjI1LCJvciI6MS4yNSwiaXIiOjAuNiwiZ3giOjAuMjUsImJ0IjotMC42LCJiaCI6MC42LCJtbyI6MC4zNSwibWMiOi0wLjMsInd2IjoxLCJibCI6MX0sInRvcCI6InNoaXJ0IiwiYm90Ijoic2xhY2tzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoibG9hZmVycyIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzk3OTA4ZiIsImJvdCI6IiMzMzM0M2YiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiMyYzJhMzMiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTUiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "07_negative2_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS4yNSwib3IiOjEuMjUsImlyIjowLjYsImd4IjowLjI1LCJidCI6LTAuNiwiYmgiOjAuNiwibW8iOjAuMzUsIm1jIjotMC4zLCJ3diI6MSwiYmwiOjF9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTUiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "07_negative2_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS4yNSwib3IiOjEuMjUsImlyIjowLjYsImd4IjowLjI1LCJidCI6LTAuNiwiYmgiOjAuNiwibW8iOjAuMzUsIm1jIjotMC4zLCJ3diI6MSwiYmwiOjF9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTUiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "07_negative2_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS4yNSwib3IiOjEuMjUsImlyIjowLjYsImd4IjowLjI1LCJidCI6LTAuNiwiYmgiOjAuNiwibW8iOjAuMzUsIm1jIjotMC4zLCJ3diI6MSwiYmwiOjF9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTUiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "A flustered face. The eyebrows float up and the mouth wavers.",
+    "In \"Adjust one by one\", move \"Gaze left/right\" to the end and see whether the face turns evasive once the eyes run away."
+   ],
+   "zh": [
+    "慌张的脸。眉毛浮起，嘴像波浪一样发抖。",
+    "在“逐项调整”中把“视线左右”拉到头，看视线逃开后是否变成含糊其辞的脸。"
+   ],
+   "ja": [
+    "うろたえた顔です。眉が浮き上がり、口が波のように震えています。",
+    "「一つずつ調節する」で「視線 左右」を端まで動かし、目が逃げるとごまかす顔に変わるか見てください。"
+   ],
+   "uz": [
+    "Sarosimaga tushgan yuz. Qoshlar koʻtarilgan, ogʻiz toʻlqindek titraydi.",
+    "«Birma-bir sozlash»da «Nigoh chap/oʻng»ni oxirigacha suring va koʻz qochganda gapni chalgʻitayotgan yuzga aylanadimi, koʻring."
+   ],
+   "ru": [
+    "Растерянное лицо. Брови приподняты, рот дрожит волной.",
+    "В «Настроить по отдельности» доведите «Взгляд влево/вправо» до конца и посмотрите, становится ли лицо уклончивым, когда взгляд убегает."
+   ],
+   "vi": [
+    "Khuôn mặt bối rối. Lông mày nhướn lên và miệng run như gợn sóng.",
+    "Ở \"Chỉnh từng phần\", kéo \"Nhìn trái/phải\" đến hết và xem khi ánh mắt lảng đi thì có thành khuôn mặt nói lấp liếm không."
+   ]
+  }
+ },
+ "08_items.html": {
+  "see": "충격을 받은 얼굴입니다. 얼굴 위쪽의 푸른 그늘이 표정 아이템입니다.",
+  "try": "하나씩 조절하기에서 얼굴 그늘을 0으로 줄이고 홍조를 올려 보세요. 같은 바탕 표정이 다른 속마음으로 읽힙니다.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "08_items_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjoxLjQsIm9yIjoxLjQsImlyIjowLjI0LCJidCI6LTAuNDUsImJoIjoxLCJtbyI6MC42LCJtdyI6MS4xNSwibWMiOi0wLjYsInd2IjowLjcsInNoIjoxfSwidG9wIjoidGVlIiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiI2M4YzZkNCIsImJvdCI6IiM2MDYxNmEiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNiOWEzZGMiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMjQiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "08_items_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjEuNCwib3IiOjEuNCwiaXIiOjAuMjQsImJ0IjotMC40NSwiYmgiOjEsIm1vIjowLjYsIm13IjoxLjE1LCJtYyI6LTAuNiwid3YiOjAuNywic2giOjF9LCJ0b3AiOiJtYWlkIiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiJjYXJkaWdhbiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjZmJmYWY4IiwiYm90IjoiIzhmOGE5YyIsIm91dGVyIjoiI2NmOWQ2MiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzZkM2YyYyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUyNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "08_items_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjEuNCwib3IiOjEuNCwiaXIiOjAuMjQsImJ0IjotMC40NSwiYmgiOjEsIm1vIjowLjYsIm13IjoxLjE1LCJtYyI6LTAuNiwid3YiOjAuNywic2giOjF9LCJ0b3AiOiJtYWlkYiIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzNDMxM2IiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjMmMyYTMzIiwidGllIjoiIzg1ODI4ZSJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTI0IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "08_items_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjoxLjQsIm9yIjoxLjQsImlyIjowLjI0LCJidCI6LTAuNDUsImJoIjoxLCJtbyI6MC42LCJtdyI6MS4xNSwibWMiOi0wLjYsInd2IjowLjcsInNoIjoxfSwidG9wIjoic2hpcnQiLCJib3QiOiJzbGFja3MiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjOTc5MDhmIiwiYm90IjoiIzMzMzQzZiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzJjMmEzMyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUyNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "08_items_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS40LCJvciI6MS40LCJpciI6MC4yNCwiYnQiOi0wLjQ1LCJiaCI6MSwibW8iOjAuNiwibXciOjEuMTUsIm1jIjotMC42LCJ3diI6MC43LCJzaCI6MX0sInRvcCI6InN1aXQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjMzgzYjYwIiwiYm90IjoiIzNjM2Y1MiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2U5ZTllZiIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUyNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "08_items_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS40LCJvciI6MS40LCJpciI6MC4yNCwiYnQiOi0wLjQ1LCJiaCI6MSwibW8iOjAuNiwibXciOjEuMTUsIm1jIjotMC42LCJ3diI6MC43LCJzaCI6MX0sInRvcCI6InN1aXQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjMzgzYjYwIiwiYm90IjoiIzNjM2Y1MiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2U5ZTllZiIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUyNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "08_items_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MS40LCJvciI6MS40LCJpciI6MC4yNCwiYnQiOi0wLjQ1LCJiaCI6MSwibW8iOjAuNiwibXciOjEuMTUsIm1jIjotMC42LCJ3diI6MC43LCJzaCI6MX0sInRvcCI6InN1aXQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJmb290IiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjMzgzYjYwIiwiYm90IjoiIzNjM2Y1MiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiI2U5ZTllZiIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUyNCIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "A shocked face. The blue shadow on the upper face is the expression item.",
+    "In \"Adjust one by one\", set \"Shadow on face\" to 0 and raise \"Blush\". The same base expression reads as a different inner feeling."
+   ],
+   "zh": [
+    "受到冲击的脸。脸上部的蓝色阴影就是表情道具。",
+    "在“逐项调整”中把“脸部阴影”降到 0，再提高“红晕”。同样的底色表情会读出不同的内心。"
+   ],
+   "ja": [
+    "ショックを受けた顔です。顔の上のほうの青い影が表情アイテムです。",
+    "「一つずつ調節する」で「顔の影」を0にし、「赤らみ」を上げてみてください。同じ土台の表情が別の本音に読めます。"
+   ],
+   "uz": [
+    "Hayratdan qotgan yuz. Yuzning yuqori qismidagi koʻk soya — ifoda belgisi.",
+    "«Birma-bir sozlash»da «Yuzdagi soya»ni 0 ga tushirib, «Qizarish»ni oshiring. Oʻsha asosiy ifoda boshqa ichki tuygʻu boʻlib oʻqiladi."
+   ],
+   "ru": [
+    "Потрясённое лицо. Синяя тень в верхней части лица — это предмет выражения.",
+    "В «Настроить по отдельности» уберите «Тень на лице» до 0 и поднимите «Румянец». То же базовое выражение читается как другое внутреннее чувство."
+   ],
+   "vi": [
+    "Khuôn mặt bị sốc. Bóng xanh ở nửa trên khuôn mặt chính là vật phẩm biểu cảm.",
+    "Ở \"Chỉnh từng phần\", giảm \"Bóng trên mặt\" về 0 rồi tăng \"Ửng hồng\". Cùng một biểu cảm nền sẽ đọc ra nỗi lòng khác."
+   ]
+  }
+ }
+}

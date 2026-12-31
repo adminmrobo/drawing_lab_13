@@ -13,7 +13,7 @@ async def main():
     ok=True
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox"])
-        page=await b.new_page();await page.route('**/fonts.g*/**',lambda r: r.abort())
+        page=await b.new_page(locale="ko-KR");await page.route('**/fonts.g*/**',lambda r: r.abort())
         errs=[];page.on("pageerror",lambda e: errs.append(str(e)))
         await page.goto("http://localhost:8765/practice/index.html#assemble");await page.wait_for_timeout(800)
         r0=await done(page,'assemble');print('assemble before',r0);ok&=not any(r0)

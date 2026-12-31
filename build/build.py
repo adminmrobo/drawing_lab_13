@@ -135,7 +135,7 @@ def footer(pre=""):
 <div class="tbl"><table><thead><tr><th>#</th><th>자료</th><th>어디에 썼나</th></tr></thead><tbody>{refs}</tbody></table></div>
 <h3>예시값·설명용 숫자</h3>
 <p>실험 얼굴의 눈썹 높이·눈 뜬 정도·입꼬리 같은 값(−1~1), 장면 표정의 견본 값, 부끄러움 점수의 무게(0.5·0.1·0.2), 신맛의 모이는 비율(0.3), 취기 점수와 구간, 피로 식, 우쭐 점수의 부품 다섯, 감동의 섞는 비율, 참기의 약·강 값, 아픔이 절반이 되는 시간(2초), 눈과 입의 감정 값과 광기 구간(1.5), 아이템 읽힘 식(0.25·0.2), 턱이 내려가는 몫(0.7)과 무너짐 경계(0.35), AI의 아이템 덧붙임 식(1 + 0.6 × 요청 수), 한 장 맞을 확률(0.8~0.99), 평가단 점수는 모두 원리를 보이기 위한 예시값입니다. 실제 사람의 표정·작품·도구마다 다릅니다. '평가단이 읽은 표정'은 실험 얼굴의 값과 가장 가까운 견본 표정을 고른 결과이며, 감정을 판정하는 검사가 아닙니다.</p>
-<p>등장인물은 모두 성인 연구원입니다(하루·시아·모아는 20대, 박사는 성인 남성). 실험 얼굴과 그림 속 인물도 모두 성인이며, 그림의 수위는 이 프로젝트의 공통 수위 기준(방송 수준까지 · 성인)을 따릅니다. 술 장면은 성인의 회식으로만, 아픔 장면은 상처 없이, 7부의 악역 표정은 무대 연기로만 다룹니다. 다른 작품의 캐릭터를 닮은 그림은 만들지 않습니다.</p>
+<p>등장인물은 모두 성인 연구원입니다(하루·시아·모아는 20대, 박사는 성인 남성). 캐릭터의 나이는 겉모습이 아니라 설정으로 정하며, 실험 얼굴과 그림 속 인물도 모두 성인입니다. 그림의 수위는 이 프로젝트의 공통 수위 기준(19세 성인물 미만)을 따릅니다. 술 장면은 성인의 회식으로만, 아픔 장면은 상처 없이, 7부의 악역 표정은 무대 연기로만 다룹니다. 다른 작품의 캐릭터를 닮은 그림은 만들지 않습니다.</p>
 <p>캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다. 캐릭터 그림: <a href="{CHARREPO}">fruitfly-lab-expressions</a>.</p>
 <p>글 · 안상선 ((주)M-Robo 대표) · <a href="{AUTHOR_URL}">저자 소개</a> · {DATE} · {VER}</p>
 <p>{links}</p>
@@ -229,7 +229,7 @@ def quiz(q, opts, ans, ok, no):
     return f'<div class="quiz" data-ans="{ans}"><div class="qq">확인 퀴즈 — {E(q)}</div><div class="opts">{b}</div><div class="fb" aria-live="polite"></div><span class="qok" hidden>{E(ok)}</span><span class="qno" hidden>{E(no)}</span></div>'
 
 def panel(no, i, p):
-    dp = f'data-panel="gen" data-spec="{E(json.dumps(p["spec"], ensure_ascii=False))}"' if p.get("spec") else f'data-panel="{p["key"]}"'
+    dp = f'data-panel="gen" data-spec=\'{E(json.dumps(p["spec"], ensure_ascii=False)).replace("&#x27;", "&#39;")}\'' if p.get("spec") else f'data-panel="{p["key"]}"'
     return (f'<div class="panel"><div class="ph"><b>실험 {no}-{i}</b><small>{E(p["note"])}</small></div>'
             f'<div id="pp-{p["key"]}" {dp}></div><div class="ctrl">{p["ctrl"]}</div><div class="readout" aria-live="polite"></div></div>')
 
@@ -343,7 +343,7 @@ def make_section(P):
         return ""
     refs = " · ".join(f'<a href="assets/refs/{f}" download>{f.replace(".png", "")}</a>' for f in REFS_DL)
     out = f"""<section class="room" id="make"><div class="wrap"><div class="roomno">{P['no']}부 · 직접 만들기</div><h2>프롬프트로 직접 만들어 보기</h2>
-<div class="box"><p>이 부에서 배운 원리를 그림 생성 AI(Genspark 등)로 직접 확인합니다. 실습은 세 가지입니다. <b>A</b>는 이 페이지 그림을 만드는 프롬프트(그림이 들어오면 그 그림을 만든 문장 그대로), <b>B</b>는 원리를 하나 빼거나 바꾼 비교용 문장입니다.</p>
+<div class="box"><p>이 부에서 배운 원리를 그림 생성 AI(Qwen-Image·Genspark 등)로 직접 확인합니다. 실습은 세 가지입니다. <b>A</b>는 이 페이지 그림을 만드는 프롬프트(그림이 들어오면 그 그림을 만든 문장 그대로), <b>B</b>는 원리를 하나 빼거나 바꾼 비교용 문장입니다.</p>
 <ol style="margin:6px 0 0;padding-left:20px"><li>새 대화를 열고 아래 '첨부'에 적힌 참고 그림을 올립니다.</li><li>A를 붙여 넣어 만들고, 확인표로 결과를 점검합니다.</li><li>B는 <b>새 대화</b>에서 같은 참고 그림을 첨부하고 B 문장 전체를 넣어 만듭니다(05편에서 같은 대화에 한 줄만 이어 붙이면 엉뚱한 그림이 자주 나왔습니다). A 결과와 나란히 비교합니다.</li><li>결과는 매번 다릅니다. 확인표가 맞으면 성공입니다.</li></ol>
 <p class="hint" style="margin-top:8px">참고 그림 내려받기: {refs}</p></div>"""
     for i, t in enumerate(tasks, 1):
@@ -357,7 +357,7 @@ def make_section(P):
         tip = f'<p class="hint">{E(t["tip"])}</p>' if t.get("tip") else ""
         out += f"""<div class="failcard" id="make{i}"><h3>실습 {i} · {E(t['title'])}</h3><p>{E(t['goal'])}</p>
 <div class="pair"><div class="promptbox"><b>A — 이 페이지 그림을 만드는 프롬프트</b><p class="hint">첨부: {E(att)}</p><pre>{E(A)}</pre><button type="button" class="btn copy">복사하기</button></div>
-<div>{art(t['key'], alt, ar, "A 결과 — Genspark로 만든 그림")}</div></div>
+<div>{art(t['key'], alt, ar, "A 결과 — 이 프롬프트로 만든 그림")}</div></div>
 <div class="pair"><div class="promptbox"><b>{E(t['b_title'])}</b><p class="hint">첨부: {E(att)} · 새 대화에서</p><pre>{E(B)}</pre><button type="button" class="btn copy">복사하기</button></div><div>{art(t['b_key'], balt, ar, "B 결과")}</div></div>
 <h4>결과에서 확인할 것</h4><ol>{chk}</ol>{resbox(MAKE_RES.get(t['key']))}{tip}</div>"""
     if not any(t['key'] in MAKE_RES for t in tasks):
@@ -369,7 +369,7 @@ def drill_section(P):
     if not ds:
         return ""
     out = f"""<section class="room" id="drill"><div class="wrap"><div class="roomno">{P['no']}부 · 연습 과제</div><h2>프롬프트 연습 과제</h2>
-<div class="box"><p>이 부의 원리를 내 손으로 프롬프트에 옮겨 보는 과제 세 개입니다. 과제마다 <b>목표 → 순서 → 넣을 프롬프트 → 확인할 것 → 예상 결과 → 자주 생기는 문제</b> 순서로 적었습니다. 예상 결과 그림 자리에는 아래 프롬프트로 Genspark에서 만든 그림이 들어가며(그림이 오기 전에는 '그림 준비 중' 자리), 요청과 다르게 나온 곳은 '실제 결과'에 그대로 적습니다. 결과는 매번 조금씩 다르니, 그림이 똑같지 않아도 '확인할 것'이 맞으면 성공입니다.</p></div>"""
+<div class="box"><p>이 부의 원리를 내 손으로 프롬프트에 옮겨 보는 과제 세 개입니다. 과제마다 <b>목표 → 순서 → 넣을 프롬프트 → 확인할 것 → 예상 결과 → 자주 생기는 문제</b> 순서로 적었습니다. 예상 결과 그림 자리에는 아래 프롬프트로 만든 그림이 들어가며(그림이 오기 전에는 '그림 준비 중' 자리), 요청과 다르게 나온 곳은 '실제 결과'에 그대로 적습니다. 결과는 매번 조금씩 다르니, 그림이 똑같지 않아도 '확인할 것'이 맞으면 성공입니다.</p></div>"""
     for i, d in enumerate(ds, 1):
         steps = "".join(f"<li>{E(x)}</li>" for x in d["steps"])
         prs = ""
@@ -432,7 +432,7 @@ def build_part(P):
         s += f'<section class="room" id="fails"><div class="wrap"><div class="roomno">{P["no"]}부 · 2단계</div><h2>장면·풍부한 표정 실패 8종 진단</h2><p class="muted">요청한 표정과 실패한 그림을 나란히 보고, 처음 걸리는 점검 항목을 고른 뒤 연결된 원리와 고치는 문장 조각을 확인합니다. 오른쪽은 고치는 조각을 넣어 다시 만든 그림입니다.</p>'
         s += "".join(failcard(f) for f in P["fails"])
         d = P["drift"]
-        s += f'<div class="failcard" id="drift"><h3>{E(d["title"])}</h3>' + "".join(f"<p>{E(x)}</p>" for x in d["body"]) + f'<div class="panel"><div class="ph"><b>실험 {P["no"]}-3</b><small>{E(d["panel"]["note"])}</small></div><div data-panel="gen" data-spec="{E(json.dumps(d["panel"]["spec"], ensure_ascii=False))}"></div><div class="ctrl">{d["panel"]["ctrl"]}</div><div class="readout" aria-live="polite"></div></div><p><span class="chip">연결된 원리</span><a href="01_romance.html#s1">1부 1단계 부끄러움</a> · <a href="08_items.html#s3">8부 3단계 아이템은 둘까지</a> · <a href="09_character_ai.html#s4">9부 4단계 장면 시트</a></p></div></div></section>'
+        s += f'<div class="failcard" id="drift"><h3>{E(d["title"])}</h3>' + "".join(f"<p>{E(x)}</p>" for x in d["body"]) + f'<div class="panel"><div class="ph"><b>실험 {P["no"]}-3</b><small>{E(d["panel"]["note"])}</small></div><div data-panel="gen" data-spec=\'{E(json.dumps(d["panel"]["spec"], ensure_ascii=False)).replace("&#x27;", "&#39;")}\'></div><div class="ctrl">{d["panel"]["ctrl"]}</div><div class="readout" aria-live="polite"></div></div><p><span class="chip">연결된 원리</span><a href="01_romance.html#s1">1부 1단계 부끄러움</a> · <a href="08_items.html#s3">8부 3단계 아이템은 둘까지</a> · <a href="09_character_ai.html#s4">9부 4단계 장면 시트</a></p></div></div></section>'
     s += make_section(P)
     s += drill_section(P)
     s += judge(P["judge"]) + summary(P) + outro(P)
@@ -469,7 +469,7 @@ def build_index():
 <li><b>처음부터 차례로</b>(권장): 부마다 실험을 눌러 보며 25~35분, 전체 6시간 안팎입니다. 1관(1~3부) → 2관(4~7부) → 3관(8~10부) → 11부 실전 연습장.</li>
 <li><b>앞 편을 안 봤다면</b>: 바로 읽어도 됩니다. 낱말은 다시 설명합니다. 기본 감정 여섯의 세기는 <a href="{EMO_SITE}">08 감정 세기 편</a>, 표정 부품과 섞기는 <a href="{EXPR_SITE}">06 표정 편</a>, 빛·확산 모델 기초는 <a href="{FIRST_SITE}">구조 먼저 보는 캐릭터 그리기 연구실</a>에 있습니다.</li>
 <li><b>AI 표정이 급하다면</b>: 8부(아이템) → 9부(다섯 줄 문장) → 10부(진단) → 11부, 막히는 표정은 1~7부의 해당 단계로 되짚어 보세요.</li>
-<li>부마다 <b>프롬프트로 직접 만들어 보기 3개</b>와 <b>프롬프트 연습 과제 3개</b>가 있습니다. 그림은 Genspark로 만들어 싣습니다(그림이 오기 전에는 '그림 준비 중' 자리로 둡니다).</li>
+<li>부마다 <b>프롬프트로 직접 만들어 보기 3개</b>와 <b>프롬프트 연습 과제 3개</b>가 있습니다. 그림은 이 프롬프트로 직접 만들어 싣습니다(아직 만들지 않은 그림은 '그림 준비 중' 자리로 둡니다).</li>
 <li>각 부 끝의 <b>평가단 채점</b>은 이야기 속 예시 점수입니다. 확인 퀴즈와 실전 연습장 미션으로 스스로 점검하세요.</li></ul></div></div></section>
 <section id="grid"><div class="wrap"><h2>표정 지도 — 장면 표정 11 · 풍부한 표정 16</h2>
 <p class="muted">실험 얼굴 하나에 눈썹·눈·입과 아이템만 바꿔 그린 27가지 표정입니다. 얼굴을 누르면 이름과 배우는 부가 나옵니다.</p>
@@ -495,7 +495,7 @@ def build_index():
 <section id="source"><div class="wrap"><h2>원리와 출처</h2>
 <p>『デジタルイラストの「表情」描き方事典』(NextCreator編集部, SBクリエイティブ, 2017)의 Part 2 「장면을 물들이는 표정」(p.89~134)과 Part 3 「풍부한 표정」(p.135~171)을 참고해 원리를 정리했습니다. 장면마다 바탕 표정과 그 위의 기호가 따로 움직이고, 같은 기호도 바탕에 따라 뜻이 달라지며, 입을 크게 벌릴 때 캐릭터가 무너지지 않게 하는 방법이 있고, 성격이 표정을 정한다는 원리입니다. 책의 그림·문장·도식·구성 순서는 옮기지 않았고, 원리만 가져와 연구실 캐릭터와 직접 움직이는 실험으로 새로 만들었습니다. 책의 예시 가운데 어린 인물과 교복 차림은 쓰지 않았고, 성인을 위한 내용으로 읽힐 수 있는 예시는 공통 수위 기준에 따라 일상의 장면으로만 바꿨습니다.</p>
 <p>부끄러움 점수·신맛의 모임·취기 점수·피로 식·우쭐 점수·감동의 섞기·참기 손잡이·아픔의 반감·엇갈림·아이템 읽힘·턱이 내려가는 몫·AI의 아이템 덧붙임 식은 이 편이 원리를 보이려고 만든 예시 모형입니다. 얼굴 근육과 섞인 감정은 Ekman·Friesen(1978)과 Ekman(1992), 화가를 위한 표정 해부는 Faigin(1990), 만화의 기호는 McCloud(1993), 과장과 캐릭터 설정표는 Thomas·Johnston(1981)을 참고해 쉽게 풀었습니다. AI 부분 수정과 캐릭터 일관성은 Rombach 외(2022), Lugmayr 외(2022), Ruiz 외(2023)를 참고했습니다.</p>
-<p>실험 얼굴은 모두 페이지 안에서 직접 계산해 그립니다. 그림은 모두 {len(PROMPTS)}장(표지 12장은 16비트 RPG 픽셀풍, 본문·실습·연습·실패 그림은 애니풍)을 Genspark로 만들어 싣습니다. 지금은 그림을 받기 전이라 '그림 준비 중' 자리로 두었고, 페이지와 실험은 그림 없이도 모두 동작합니다. 그림이 들어오면 요청과 다르게 나온 곳을 설명과 '실제 결과'에 그대로 적습니다.</p></div></section>
+<p>실험 얼굴은 모두 페이지 안에서 직접 계산해 그립니다. 그림은 모두 {len(PROMPTS)}장(표지 12장은 16비트 RPG 픽셀풍, 본문·실습·연습·실패 그림은 애니풍)입니다. 직접 만들기·연습 과제·실패와 고친 그림 {sum(1 for k in PROMPTS if has_img(k))}장은 로컬 그림 모델 Qwen-Image-2.1로 만들어 실었고, 요청과 다르게 나온 곳은 설명과 '실제 결과'에 그대로 적었습니다. 아직 만들지 않은 그림은 '그림 준비 중' 자리로 두었으며, 페이지와 실험은 그림 없이도 모두 동작합니다.</p></div></section>
 """
     s += kg_block("index", [P["file"] for P in PARTS] + ["practice/index.html", "practice/sheet.html"])
     s += footer()
@@ -591,4 +591,5 @@ if __name__ == "__main__":
         build_part(P)
     build_practice()
     build_sheet()
+    import add_dolls; add_dolls.run()  # 인형으로 직접 돌려 보기
     print("built", len(PARTS) + 3, "pages")

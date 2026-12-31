@@ -1,0 +1,274 @@
+{
+"저자 소개": {
+"zh": "作者介绍",
+"ja": "著者紹介",
+"uz": "Muallif haqida",
+"ru": "Об авторе",
+"vi": "Giới thiệu tác giả",
+"en": "About the author"
+},
+"목차": {
+"zh": "目录",
+"ja": "目次",
+"uz": "Mundarija",
+"ru": "Оглавление",
+"vi": "Mục lục",
+"en": "Index"
+},
+"11부 실전 연습장": {
+"zh": "第11部 实战练习场",
+"ja": "第11部 実戦練習場",
+"uz": "11 Amaliyot xonasi",
+"ru": "11 полигон",
+"vi": "Phần 11 Bãi luyện thực hành",
+"en": "Part 11 Practice Room"
+},
+"저장소": {
+"zh": "仓库",
+"ja": "リポジトリ",
+"uz": "Ombor",
+"ru": "Репозиторий",
+"vi": "Kho mã",
+"en": "Repository"
+},
+"실전 연습장": {
+"en": "Practice Lab",
+"zh": "实战练习场",
+"ja": "実践演習場",
+"uz": "Amaliyot xonasi",
+"ru": "Тренировочный полигон",
+"vi": "Bãi luyện thực hành"
+},
+"11부 · 부록": {
+"en": "Part 11 · Appendix",
+"zh": "第11部 · 附录",
+"ja": "第11部・付録",
+"uz": "11-bo‘lim · ilova",
+"ru": "Часть 11 · приложение",
+"vi": "Phần 11 · Phụ lục"
+},
+"빈 시트": {
+"en": "Blank sheet",
+"zh": "空白表",
+"ja": "空のシート",
+"uz": "Bo‘sh varaq",
+"ru": "Пустой лист",
+"vi": "Tờ trống"
+},
+"인쇄하기": {
+"en": "Print",
+"zh": "打印",
+"ja": "印刷する",
+"uz": "Chop etish",
+"ru": "Печать",
+"vi": "In"
+},
+"날짜": {
+"en": "Date",
+"zh": "日期",
+"ja": "日付",
+"uz": "Sana",
+"ru": "Дата",
+"vi": "Ngày"
+},
+"견본 표정으로 채우기": {
+"en": "Fill with example expressions",
+"zh": "用示例表情填写",
+"ja": "見本の表情で埋める",
+"uz": "Namunaviy ifodalar bilan toʻldirish",
+"ru": "Заполнить образцом",
+"vi": "Điền bằng mẫu biểu cảm"
+},
+"구조 먼저 그리기 연구실": {
+"en": "Structure First Drawing Lab",
+"zh": "先画结构 研究室",
+"ja": "構造からまず描く 研究室",
+"uz": "Avval tuzilmani chizing — Laboratoriya",
+"ru": "Сначала рисуем структуру · Лаборатория",
+"vi": "Vẽ cấu trúc trước · Phòng thí nghiệm"
+},
+"구조 먼저 그리기": {
+"en": "Structure First Drawing",
+"zh": "先画结构",
+"ja": "構造からまず描く",
+"uz": "Avval tuzilmani chizing",
+"ru": "Сначала рисуем структуру",
+"vi": "Vẽ cấu trúc trước"
+},
+"장면·풍부한 표정 편": {
+"en": "Scene & Rich Expressions Edition",
+"zh": "场景·丰富表情篇",
+"ja": "場面・豊かな表情編",
+"uz": "Sahna va boy ifodalar boʻlimi",
+"ru": "выпуск о сценах и богатой мимике",
+"vi": "Phần biểu cảm theo cảnh và biểu cảm phong phú"
+},
+"장면 표정": {
+"en": "scene expressions",
+"zh": "场景表情",
+"ja": "場面の表情",
+"uz": "sahna ifodalari",
+"ru": "выражения по сценам",
+"vi": "biểu cảm theo cảnh"
+},
+"풍부한 표정": {
+"en": "rich expressions",
+"zh": "丰富表情",
+"ja": "豊かな表情",
+"uz": "boy ifodalar",
+"ru": "богатая мимика",
+"vi": "biểu cảm phong phú"
+},
+"표정 아이템": {
+"en": "expression item",
+"zh": "表情道具",
+"ja": "表情アイテム",
+"uz": "ifoda belgisi",
+"ru": "предмет выражения",
+"vi": "vật phẩm biểu cảm"
+},
+"아이템": {
+"en": "item",
+"zh": "道具",
+"ja": "アイテム",
+"uz": "belgi",
+"ru": "предмет",
+"vi": "vật phẩm"
+},
+"바탕 표정": {
+"en": "base expression",
+"zh": "底色表情",
+"ja": "土台の表情",
+"uz": "asosiy ifoda",
+"ru": "базовое выражение",
+"vi": "biểu cảm nền"
+},
+"홍조": {
+"en": "blush",
+"zh": "红晕",
+"ja": "赤らみ",
+"uz": "qizarish",
+"ru": "румянец",
+"vi": "ửng hồng"
+},
+"땀": {
+"en": "sweat",
+"zh": "汗",
+"ja": "汗",
+"uz": "ter",
+"ru": "пот",
+"vi": "mồ hôi"
+},
+"그늘": {
+"en": "shadow",
+"zh": "阴影",
+"ja": "影",
+"uz": "soya",
+"ru": "тень",
+"vi": "bóng"
+},
+"창백": {
+"en": "pallor",
+"zh": "苍白",
+"ja": "青ざめ",
+"uz": "rangparlik",
+"ru": "бледность",
+"vi": "tái nhợt"
+},
+"눈물": {
+"en": "tears",
+"zh": "眼泪",
+"ja": "涙",
+"uz": "koʻz yoshi",
+"ru": "слёзы",
+"vi": "nước mắt"
+},
+"구조 분해": {
+"en": "Structure breakdown",
+"zh": "结构分解",
+"ja": "構造分解",
+"uz": "Tuzilmani ajratish",
+"ru": "Разбор структуры",
+"vi": "Phân tích cấu trúc"
+},
+"구조도": {
+"en": "structure guide",
+"zh": "结构图",
+"ja": "構造図",
+"uz": "tuzilma chizmasi",
+"ru": "схема структуры",
+"vi": "sơ đồ cấu trúc"
+},
+"실패 실험실": {
+"en": "Failure Lab",
+"zh": "失败实验室",
+"ja": "失敗実験室",
+"uz": "Xatolar laboratoriyasi",
+"ru": "Лаборатория ошибок",
+"vi": "Phòng thí nghiệm lỗi"
+},
+"평가단": {
+"en": "review panel",
+"zh": "评审团",
+"ja": "評価団",
+"uz": "baholovchilar",
+"ru": "жюри",
+"vi": "ban đánh giá"
+},
+"다섯 줄 문장": {
+"en": "five-line prompt",
+"zh": "五行提示语",
+"ja": "5行の文",
+"uz": "besh qatorli matn",
+"ru": "промпт из пяти строк",
+"vi": "câu lệnh năm dòng"
+},
+"프롬프트로 직접 만들어 보기": {
+"en": "Make it yourself with a prompt",
+"zh": "用提示词亲手做做看",
+"ja": "プロンプトで自分で作ってみる",
+"uz": "Prompt bilan oʻzingiz yasab koʻring",
+"ru": "Сделайте сами по промпту",
+"vi": "Tự tạo bằng câu lệnh"
+},
+"프롬프트 연습 과제": {
+"en": "Prompt practice tasks",
+"zh": "提示词练习题",
+"ja": "プロンプト練習課題",
+"uz": "Prompt mashqlari",
+"ru": "Упражнения с промптами",
+"vi": "Bài tập câu lệnh"
+},
+"인형으로 직접 돌려 보기": {
+"en": "Turn the dolls yourself",
+"zh": "亲手转动人偶",
+"ja": "人形を自分で回してみる",
+"uz": "Qoʻgʻirchoqni oʻzingiz aylantiring",
+"ru": "Поверните кукол сами",
+"vi": "Tự xoay búp bê"
+},
+"캐릭터 엔진": {
+"en": "Character Engine",
+"zh": "角色引擎",
+"ja": "キャラクターエンジン",
+"uz": "Personaj dvigateli",
+"ru": "Движок персонажей",
+"vi": "Bộ máy nhân vật"
+},
+"그림 준비 중": {
+"en": "Image in preparation",
+"zh": "图片准备中",
+"ja": "画像準備中",
+"uz": "Rasm tayyorlanmoqda",
+"ru": "Изображение готовится",
+"vi": "Hình đang chuẩn bị"
+},
+"하루": {
+"en": "Haru",
+"zh": "Haru",
+"ja": "ハル",
+"uz": "Haru",
+"ru": "Хару",
+"vi": "Haru"
+}
+}

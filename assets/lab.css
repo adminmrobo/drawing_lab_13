@@ -17,7 +17,7 @@ body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 var(--font);w
 a{color:var(--blue)}
 :focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
-h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:8px 0 12px;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:8px 0 12px;text-wrap:balance;overflow-wrap:anywhere}
 h2{font-size:clamp(23px,3vw,32px);line-height:1.35;margin:0 0 10px;text-wrap:balance}
 h3{font-size:19px;margin:22px 0 8px}
 p{margin:0 0 12px}
@@ -63,7 +63,7 @@ section.room{padding:88px 0 20px;border-top:1px solid var(--rule)}
 .three li{margin:4px 0}
 details.abbr{margin-top:8px;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:8px 14px}
 details summary{cursor:pointer;font-weight:600}
-details.abbr dl{margin:8px 0 0;display:grid;grid-template-columns:max-content 1fr;gap:4px 14px}
+details.abbr dl{margin:8px 0 0;display:grid;grid-template-columns:fit-content(42%) minmax(0,1fr);gap:4px 14px}details.abbr dt,details.abbr dd{overflow-wrap:anywhere;min-width:0}
 details.abbr dt{font-weight:700;font-family:var(--math)}
 details.abbr dd{margin:0}
 
@@ -125,7 +125,7 @@ th{background:var(--panel2)}
 .panel .ph small{color:var(--muted)}
 .panel svg{width:100%;height:auto;display:block;touch-action:none;user-select:none;-webkit-user-select:none}
 .panel .ctrl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:10px 0 4px}
-.panel .ctrl label{display:flex;gap:8px;align-items:center;font-size:14.5px}
+.panel .ctrl label{display:flex;gap:8px;align-items:center;font-size:14.5px}.ctrl label{flex-wrap:wrap;max-width:100%;min-width:0}.ctrl select,.ctrl input[type=range]{max-width:100%;min-width:0}
 .panel input[type=range]{width:220px;max-width:60vw;accent-color:var(--teal)}
 .panel button,.btn{font:inherit;font-size:14px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;padding:5px 12px;cursor:pointer}
 .panel button.on,.btn.on{background:var(--navy);color:#fff}
