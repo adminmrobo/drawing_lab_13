@@ -55,7 +55,7 @@
 등장인물은 모두 성인입니다(하루·시아·모아 20대, 박사 성인 남성). 나이는 겉모습이 아니라 설정으로 정합니다. 그림 수위는 프로젝트 공통 수위 기준(19세 성인물 미만)을 따르며, 술 장면은 성인의 회식으로만, 아픔 장면은 상처 없이, 7부의 악역 표정은 무대 연기로만 다룹니다.
 
 - 구조 분해: 완성 그림 6장에서 표정 신호를 꺼내 문장으로 옮기는 `structure.html` (자료 `build/structure_data.py`, 만드는 코드 `build/structure_page.py`)
-- 인형으로 직접 돌려 보기: 1~8부 끝에 그 부의 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판과 여섯 외국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+- 인형으로 직접 돌려 보기: 1~9부 끝에 그 부의 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판과 여섯 외국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
 
 ## 빌드와 점검
 

@@ -646,5 +646,86 @@
     "Ở \"Chỉnh từng phần\", giảm \"Bóng trên mặt\" về 0 rồi tăng \"Ửng hồng\". Cùng một biểu cảm nền sẽ đọc ra nỗi lòng khác."
    ]
   }
+ },
+ "09_character_ai.html": {
+  "see": "일곱 명의 뿌듯함입니다. 같은 이름의 표정이지만 하루, 모아, 시아, 작화선생은 눈과 입의 값이 저마다 다릅니다.",
+  "try": "두 명을 각각 다른 창에 열어 놓고, 성격이 표정의 크기를 어떻게 바꾸는지 견주어 보세요.",
+  "d": [
+   {
+    "n": "하루",
+    "f": "09_character_ai_haru.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJoYXJ1Iiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLjUsIm9yIjowLjUsImJoIjowLjM1LCJiYSI6MC4xNSwibWMiOjEsIm14IjowLjE1LCJibCI6MC40LCJsbCI6MC4yNSwiaG4iOi03LCJociI6NH0sInRvcCI6InRlZSIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImZvb3QiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNjOGM2ZDQiLCJib3QiOiIjNjA2MTZhIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjYjlhM2RjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE2IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "모아",
+    "f": "09_character_ai_moa.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJtb2EiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjAsIm9yIjowLCJhciI6MC45LCJiaCI6MC4zLCJtYyI6MC45NSwiYmwiOjAuNn0sInRvcCI6Im1haWQiLCJib3QiOiJzaG9ydHMiLCJvdXRlciI6ImNhcmRpZ2FuIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiNmYmZhZjgiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjY2Y5ZDYyIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjNmQzZjJjIiwidGllIjoiIzhkMmIzYiJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE2IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "시아",
+    "f": "09_character_ai_sia.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJzaWEiLCJzYyI6bnVsbCwibG4iOjAsImYiOnsib2wiOjAuOSwib3IiOjAuOSwiYmgiOjAuMiwibXciOjEuMDUsIm1jIjoxLCJibCI6MC41LCJsbCI6MC4yLCJociI6LTZ9LCJ0b3AiOiJtYWlkYiIsImJvdCI6InNob3J0cyIsIm91dGVyIjoiIiwic2NhcmYiOmZhbHNlLCJzaG9lcyI6ImxvYWZlcnMiLCJmaXQiOjAsImxlbiI6MCwiY29sIjp7InRvcCI6IiMzNDMxM2IiLCJib3QiOiIjOGY4YTljIiwib3V0ZXIiOiIjZjdmOGZiIiwic2NhcmYiOiIjM2EzYjQ2Iiwic2hvZXMiOiIjMmMyYTMzIiwidGllIjoiIzg1ODI4ZSJ9LCJoYWlyIjoiaGFpckwiLCJiYW5kIjp0cnVlLCJyaWJib24iOnRydWUsInRpZSI6dHJ1ZSwiZHJvcCI6dHJ1ZSwiYXByb24iOnRydWUsInBlbmNpbCI6dHJ1ZSwiYm93Ijp0cnVlLCJiZXJldCI6dHJ1ZSwiZ2xhc3MiOnRydWUsInBvc2UiOiJzdGFuZCIsImNhbSI6eyJ5YXciOjAsInBpdGNoIjowLCJkaXN0IjoxLjIsInJvbGwiOjAsInNob3QiOiJmYWNlIn0sIm1vZGUiOjAsIm9uZSI6dHJ1ZSwiY21wIjoic29sbyIsInRhYiI6ImZhY2UiLCJtdiI6LTEsImV4IjoiRTE2IiwicHciOjEwMCwib3duIjp0cnVlfQ",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "작화선생",
+    "f": "09_character_ai_teacher.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ0ZWFjaGVyIiwic2MiOm51bGwsImxuIjowLCJmIjp7Im9sIjowLjcsIm9yIjowLjcsImJoIjowLjEsImJhIjowLjMsIm13IjowLjk1LCJtYyI6MC44NSwibXgiOjAuMiwibGwiOjAuMTUsImhyIjo1fSwidG9wIjoic2hpcnQiLCJib3QiOiJzbGFja3MiLCJvdXRlciI6IiIsInNjYXJmIjpmYWxzZSwic2hvZXMiOiJsb2FmZXJzIiwiZml0IjowLCJsZW4iOjAsImNvbCI6eyJ0b3AiOiIjOTc5MDhmIiwiYm90IjoiIzMzMzQzZiIsIm91dGVyIjoiI2Y3ZjhmYiIsInNjYXJmIjoiIzNhM2I0NiIsInNob2VzIjoiIzJjMmEzMyIsInRpZSI6IiM4ZDJiM2IifSwiaGFpciI6ImhhaXJMIiwiYmFuZCI6dHJ1ZSwicmliYm9uIjp0cnVlLCJ0aWUiOnRydWUsImRyb3AiOnRydWUsImFwcm9uIjp0cnVlLCJwZW5jaWwiOnRydWUsImJvdyI6dHJ1ZSwiYmVyZXQiOnRydWUsImdsYXNzIjp0cnVlLCJwb3NlIjoic3RhbmQiLCJjYW0iOnsieWF3IjowLCJwaXRjaCI6MCwiZGlzdCI6MS4yLCJyb2xsIjowLCJzaG90IjoiZmFjZSJ9LCJtb2RlIjowLCJvbmUiOnRydWUsImNtcCI6InNvbG8iLCJ0YWIiOiJmYWNlIiwibXYiOi0xLCJleCI6IkUxNiIsInB3IjoxMDAsIm93biI6dHJ1ZX0",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X1",
+    "f": "09_character_ai_x1.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MSIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC41LCJvciI6MC41LCJiaCI6MC4zNSwiYmEiOjAuMTUsIm1jIjoxLCJteCI6MC4xNSwiYmwiOjAuNCwibGwiOjAuMjUsImhuIjotNywiaHIiOjR9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTYiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X2",
+    "f": "09_character_ai_x2.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MiIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC41LCJvciI6MC41LCJiaCI6MC4zNSwiYmEiOjAuMTUsIm1jIjoxLCJteCI6MC4xNSwiYmwiOjAuNCwibGwiOjAuMjUsImhuIjotNywiaHIiOjR9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTYiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   },
+   {
+    "n": "X3",
+    "f": "09_character_ai_x3.webp",
+    "u": "https://adminmrobo.github.io/drawing_lab_engine_part01/#s=eyJ3aG8iOiJ4MyIsInNjIjpudWxsLCJsbiI6MCwiZiI6eyJvbCI6MC41LCJvciI6MC41LCJiaCI6MC4zNSwiYmEiOjAuMTUsIm1jIjoxLCJteCI6MC4xNSwiYmwiOjAuNCwibGwiOjAuMjUsImhuIjotNywiaHIiOjR9LCJ0b3AiOiJzdWl0IiwiYm90Ijoic2hvcnRzIiwib3V0ZXIiOiIiLCJzY2FyZiI6ZmFsc2UsInNob2VzIjoiZm9vdCIsImZpdCI6MCwibGVuIjowLCJjb2wiOnsidG9wIjoiIzM4M2I2MCIsImJvdCI6IiMzYzNmNTIiLCJvdXRlciI6IiNmN2Y4ZmIiLCJzY2FyZiI6IiMzYTNiNDYiLCJzaG9lcyI6IiNlOWU5ZWYiLCJ0aWUiOiIjOGQyYjNiIn0sImhhaXIiOiJoYWlyTCIsImJhbmQiOnRydWUsInJpYmJvbiI6dHJ1ZSwidGllIjp0cnVlLCJkcm9wIjp0cnVlLCJhcHJvbiI6dHJ1ZSwicGVuY2lsIjp0cnVlLCJib3ciOnRydWUsImJlcmV0Ijp0cnVlLCJnbGFzcyI6dHJ1ZSwicG9zZSI6InN0YW5kIiwiY2FtIjp7InlhdyI6MCwicGl0Y2giOjAsImRpc3QiOjEuMiwicm9sbCI6MCwic2hvdCI6ImZhY2UifSwibW9kZSI6MCwib25lIjp0cnVlLCJjbXAiOiJzb2xvIiwidGFiIjoiZmFjZSIsIm12IjotMSwiZXgiOiJFMTYiLCJwdyI6MTAwLCJvd24iOnRydWV9",
+    "w": 270,
+    "h": 270
+   }
+  ],
+  "tr": {
+   "en": [
+    "Pride on seven characters. The expression has the same name, but Haru, Moa, Sia and the Drawing Teacher each have different eye and mouth values.",
+    "Open two characters in separate windows and compare how personality changes the size of an expression."
+   ],
+   "zh": [
+    "七个人的得意。表情名称相同，但 Haru、茉雅、西娅、作画老师的眼睛和嘴的数值各不相同。",
+    "在两个窗口分别打开两个人物，比较性格如何改变表情的大小。"
+   ],
+   "ja": [
+    "七人の誇らしげな顔です。同じ名前の表情でも、ハル・モア・シア・作画先生は目と口の値がそれぞれ違います。",
+    "二人を別々のウィンドウで開き、性格が表情の大きさをどう変えるか比べてください。"
+   ],
+   "uz": [
+    "Yetti personajning gʻururi. Ifoda nomi bir xil, lekin Haru, Moa, Sia va rasm ustozida koʻz va ogʻiz qiymatlari har xil.",
+    "Ikki personajni alohida oynalarda ochib, feʼl-atvor ifoda kattaligini qanday oʻzgartirishini solishtiring."
+   ],
+   "ru": [
+    "Гордость у семи персонажей. Название одно, но у Хару, Моа, Сиа и учительницы рисования значения глаз и рта разные.",
+    "Откройте двух персонажей в разных окнах и сравните, как характер меняет размах выражения."
+   ],
+   "vi": [
+    "Vẻ tự hào của bảy nhân vật. Cùng tên biểu cảm nhưng Haru, Moa, Sia và cô giáo vẽ có giá trị mắt, miệng khác nhau.",
+    "Mở hai nhân vật ở hai cửa sổ và so xem tính cách làm biểu cảm lớn nhỏ khác nhau thế nào."
+   ]
+  }
  }
 }
