@@ -128,7 +128,7 @@ This series is available in the Korean original and six foreign-language edition
 All characters are adults (Haru, Sia, and Moa are in their 20s; the Doctor is an adult man). Age is set by the character profile, not by appearance. Image rating follows the project-wide standard (stays short of 19+ adult material): drinking scenes appear only as adult get-togethers, pain scenes have no wounds, and the villain expressions in Part 7 are shown only as stage acting.
 
 - Structure breakdown: the `structure.html` page pulls expression cues out of six finished images and turns them into sentences (data: `build/structure_data.py`, builder code: `build/structure_page.py`)
-- Turn the dolls yourself: at the end of Parts 1–8, seven dolls showing that part's expressions are placed and linked to the same scene in the [Character Engine](https://adminmrobo.github.io/drawing_lab_engine_part01/) (Korean edition and the six foreign-language editions). Data: `build/dolls.json`, images: `assets/dolls/`, code: `build/add_dolls.py`
+- Turn the dolls yourself: at the end of Parts 1–9, seven dolls showing that part's expressions are placed and linked to the same scene in the [Character Engine](https://adminmrobo.github.io/drawing_lab_engine_part01/) (Korean edition and the six foreign-language editions). Data: `build/dolls.json`, images: `assets/dolls/`, code: `build/add_dolls.py`
 
 ## Build and checks
 
@@ -201,7 +201,7 @@ Character names, settings, and images may not be used without the permission of 
 登场人物均为成年人（Haru、西娅、茉雅为20多岁，博士为成年男性）。年龄由设定而非外貌决定。图片尺度遵循项目通用尺度标准（未满19岁成人向内容的标准）：饮酒场景仅限成人聚餐，疼痛场景不出现伤口，第7部的反派表情仅作为舞台表演呈现。
 
 - 结构分解：从6张成品图中提取表情信号并转写为文字的`structure.html`（数据 `build/structure_data.py`，生成代码 `build/structure_page.py`）
-- 亲手转动人偶：在第1至8部末尾各放置一组表现该部表情的七个人偶，并通过[角色引擎](https://adminmrobo.github.io/drawing_lab_engine_part01/)的同一场景相连（韩文版与六个外文版）。数据 `build/dolls.json`，图片 `assets/dolls/`，嵌入代码 `build/add_dolls.py`
+- 亲手转动人偶：在第1至9部末尾各放置一组表现该部表情的七个人偶，并通过[角色引擎](https://adminmrobo.github.io/drawing_lab_engine_part01/)的同一场景相连（韩文版与六个外文版）。数据 `build/dolls.json`，图片 `assets/dolls/`，嵌入代码 `build/add_dolls.py`
 
 ## 构建与检查
 
@@ -274,7 +274,7 @@ python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 登場人物はすべて成人です（ハル・シア・モアは20代、博士は成人男性）。年齢は見た目ではなく設定で決めます。絵の表現レベルはプロジェクト共通の基準（19歳以上向けの成人作品未満）に従い、お酒の場面は大人の会食としてのみ、痛みの場面は傷なしで、第7部の悪役の表情は舞台の演技としてのみ扱います。
 
 - 構造分解: 完成画像6枚から表情のシグナルを取り出して文に移す `structure.html`（資料 `build/structure_data.py`、作成コード `build/structure_page.py`）
-- 人形で直接回して見る: 1〜8部の最後に、その部の表情をする七体の人形を置き、[キャラクターエンジン](https://adminmrobo.github.io/drawing_lab_engine_part01/)の同じ場面につないでいます（韓国語版と外国語版6種）。資料 `build/dolls.json`、画像 `assets/dolls/`、組み込みコード `build/add_dolls.py`
+- 人形で直接回して見る: 1〜9部の最後に、その部の表情をする七体の人形を置き、[キャラクターエンジン](https://adminmrobo.github.io/drawing_lab_engine_part01/)の同じ場面につないでいます（韓国語版と外国語版6種）。資料 `build/dolls.json`、画像 `assets/dolls/`、組み込みコード `build/add_dolls.py`
 
 ## ビルドと点検
 
@@ -347,7 +347,7 @@ Faqat 『デジタルイラストの「表情」描き方事典』(NextCreator�
 Barcha qahramonlar voyaga yetgan (Haru, Sia, Moa 20 yoshlarda, Doktor voyaga yetgan erkak). Yosh tashqi koʻrinishga qarab emas, personaj tavsifida belgilanadi. Rasmlar loyihaning umumiy kontent chegarasi mezoniga (19+ kattalar kontentidan past) amal qiladi: ichkilik sahnalari faqat kattalarning jamoaviy ziyofati sifatida, ogʻriq sahnalari jarohatsiz, 7-boʻlimdagi salbiy qahramon ifodalari esa faqat sahna ijrosi sifatida beriladi.
 
 - Tuzilmani ajratish: 6 ta tayyor rasmdan ifoda signallarini ajratib olib, matnga koʻchiradigan `structure.html` (maʼlumot `build/structure_data.py`, yaratuvchi kod `build/structure_page.py`)
-- Qoʻgʻirchoqni oʻzingiz aylantiring: 1~8-boʻlimlar oxirida shu boʻlim ifodalarini koʻrsatayotgan yettita qoʻgʻirchoq joylashtirilgan va ular [Personaj dvigateli](https://adminmrobo.github.io/drawing_lab_engine_part01/)dagi xuddi shu sahnaga bogʻlangan (koreyscha nusxa va oltita xorijiy nusxa). Maʼlumot `build/dolls.json`, rasmlar `assets/dolls/`, joylovchi kod `build/add_dolls.py`
+- Qoʻgʻirchoqni oʻzingiz aylantiring: 1~9-boʻlimlar oxirida shu boʻlim ifodalarini koʻrsatayotgan yettita qoʻgʻirchoq joylashtirilgan va ular [Personaj dvigateli](https://adminmrobo.github.io/drawing_lab_engine_part01/)dagi xuddi shu sahnaga bogʻlangan (koreyscha nusxa va oltita xorijiy nusxa). Maʼlumot `build/dolls.json`, rasmlar `assets/dolls/`, joylovchi kod `build/add_dolls.py`
 
 ## Yigʻish va tekshirish
 
@@ -420,7 +420,7 @@ Personaj nomlari, ularning tavsifi va rasmlaridan mualliflik huquqi egasi Ahn Sa
 Все персонажи — взрослые (Хару, Сия и Моа — за 20, Доктор — взрослый мужчина). Возраст определяется не внешностью, а описанием персонажа. Уровень изображений следует общему стандарту проекта (ниже взрослого контента 19+): сцены с алкоголем — только корпоративный ужин взрослых, сцены боли — без ран, злодейские выражения в части 7 — только как сценическая игра.
 
 - Разбор структуры: `structure.html`, где из 6 готовых рисунков извлекаются сигналы мимики и переводятся в текст (данные `build/structure_data.py`, код сборки `build/structure_page.py`)
-- Поверните кукол сами: в конце частей 1–8 стоят семь кукол с выражениями этой части и ссылка на ту же сцену в [Движке персонажей](https://adminmrobo.github.io/drawing_lab_engine_part01/) (в корейской версии и шести переводных). Данные `build/dolls.json`, картинки `assets/dolls/`, код вставки `build/add_dolls.py`
+- Поверните кукол сами: в конце частей 1–9 стоят семь кукол с выражениями этой части и ссылка на ту же сцену в [Движке персонажей](https://adminmrobo.github.io/drawing_lab_engine_part01/) (в корейской версии и шести переводных). Данные `build/dolls.json`, картинки `assets/dolls/`, код вставки `build/add_dolls.py`
 
 ## Сборка и проверка
 
@@ -493,7 +493,7 @@ Chỉ tham khảo nguyên lý trong Part 2 (p.89~134) và Part 3 (p.135~171) c�
 Mọi nhân vật đều là người trưởng thành (Haru, Sia, Moa ngoài 20 tuổi, Tiến sĩ là nam giới trưởng thành). Tuổi được xác định theo thiết lập chứ không theo ngoại hình. Mức độ nội dung hình vẽ tuân theo tiêu chuẩn chung của dự án (dưới mức nội dung người lớn 19+): cảnh uống rượu chỉ là buổi liên hoan của người lớn, cảnh đau không có vết thương, biểu cảm phản diện ở Phần 7 chỉ được thể hiện như diễn trên sân khấu.
 
 - Phân tích cấu trúc: `structure.html` rút tín hiệu biểu cảm từ 6 hình hoàn chỉnh và chuyển thành câu chữ (dữ liệu `build/structure_data.py`, mã tạo trang `build/structure_page.py`)
-- Tự xoay búp bê: cuối mỗi Phần 1~8 có bảy búp bê mang biểu cảm của phần đó, liên kết đến cùng cảnh đó trong [Bộ máy nhân vật](https://adminmrobo.github.io/drawing_lab_engine_part01/) (bản tiếng Hàn và sáu bản ngoại ngữ). Dữ liệu `build/dolls.json`, hình `assets/dolls/`, mã chèn `build/add_dolls.py`
+- Tự xoay búp bê: cuối mỗi Phần 1~9 có bảy búp bê mang biểu cảm của phần đó, liên kết đến cùng cảnh đó trong [Bộ máy nhân vật](https://adminmrobo.github.io/drawing_lab_engine_part01/) (bản tiếng Hàn và sáu bản ngoại ngữ). Dữ liệu `build/dolls.json`, hình `assets/dolls/`, mã chèn `build/add_dolls.py`
 
 ## Dựng và kiểm tra
 
